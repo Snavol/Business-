@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Strategie · Tailored Marketing Solutions · Sioux Falls</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Strategie creates tailored marketing strategies for growth-focused companies. Strategy & consulting, social media, paid ads, email, creative and web design from Sioux Falls, South Dakota.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,500;1,400;1,500&family=Manrope:wght@300;400;500;600&family=Caveat:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#1f4e5f;--teal2:#2b6476;--deep:#143845;--ivory:#f6f3ee;--stone:#ebe6de;--ink:#1a2226;--muted:#6d777b;--line:#d9d3c9;--coral:#e9805b;--sky:#7fb4c4}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ivory);color:var(--ink);font-family:Manrope,system-ui,sans-serif;font-weight:400;line-height:1.7;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(1220px,90vw);margin:0 auto}
+h1,h2,h3{font-family:Cormorant,Georgia,serif;font-weight:400;line-height:1.02;letter-spacing:-.01em}
+h2{font-size:clamp(2.5rem,5.6vw,4.8rem);margin:.7rem 0 1.2rem}
+h2 em,h1 em{font-style:italic;color:var(--teal2)}
+.kick{font-size:.7rem;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--teal2)}
+.lead{color:var(--muted);max-width:54ch;font-size:1.06rem}
+section{padding:140px 0;position:relative}
+.rv{opacity:0;transform:translateY(26px);transition:opacity 1.1s ease,transform 1.1s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.btn{display:inline-flex;align-items:center;gap:.8rem;padding:1rem 1.8rem;border-radius:99px;font-size:.8rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;border:1px solid currentColor;transition:.35s;background:none;cursor:pointer;font-family:inherit;color:inherit}
+.btn.fill{background:var(--teal);border-color:var(--teal);color:#fff}
+.btn:hover{background:var(--deep);border-color:var(--deep);color:#fff}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:24px 5vw;transition:.5s;color:#fff}
+nav.solid{background:rgba(246,243,238,.92);backdrop-filter:blur(12px);color:var(--ink);padding:14px 5vw;box-shadow:0 1px 0 var(--line)}
+.logo{font-family:Manrope;font-weight:600;letter-spacing:.28em;font-size:1.05rem;text-decoration:none;position:relative}
+.logo span{position:relative}
+.logo span::after{content:"";position:absolute;left:50%;bottom:-5px;width:5px;height:5px;margin-left:-2px;border-radius:50%;background:currentColor}
+nav ul{display:flex;gap:2.4rem;list-style:none;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;font-weight:500}
+nav ul a{text-decoration:none;opacity:.8}nav ul a:hover{opacity:1}
+nav .btn{padding:.7rem 1.3rem;font-size:.7rem}
+@media(max-width:960px){nav ul{display:none}}
+
+/* HERO */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;background:var(--deep);color:#fff;overflow:hidden;padding:120px 0 80px}
+.rings{position:absolute;right:-18vw;top:50%;width:min(1100px,120vw);aspect-ratio:1;transform:translateY(-50%);pointer-events:none}
+.rings i{position:absolute;inset:var(--s);border-radius:50%;border:1px solid rgba(127,180,196,.18);animation:ripple 9s ease-in-out infinite;animation-delay:var(--d)}
+@keyframes ripple{0%,100%{transform:scale(.96);opacity:.5}50%{transform:scale(1.03);opacity:1}}
+.hero .glow{position:absolute;right:8vw;top:30%;width:42vw;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(43,100,118,.9),transparent 65%);filter:blur(30px)}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center}
+.hero .kick{color:var(--sky)}
+.hero h1{font-size:clamp(3.4rem,8.2vw,7.6rem);margin:1.4rem 0 1.6rem}
+.hero h1 em{color:var(--sky)}
+.hero h1 .w{display:inline-block;overflow:hidden;vertical-align:bottom}
+.hero h1 .w span{display:inline-block;transform:translateY(105%);transition:transform 1.3s cubic-bezier(.2,.7,.2,1)}
+.hero.go h1 .w span{transform:none}
+.hero p{color:#c6d6db;max-width:46ch;font-size:1.1rem;margin-bottom:2.4rem}
+.hero .btn{color:#fff}
+.hero .btn.fill{background:#fff;color:var(--deep);border-color:#fff}
+.portrait{position:relative;aspect-ratio:4/5;max-width:420px;margin-left:auto;width:100%}
+.portrait .a{position:absolute;inset:0 18% 14% 0;border-radius:220px 220px 6px 6px;overflow:hidden;box-shadow:0 40px 80px -30px rgba(0,0,0,.6)}
+.portrait .b{position:absolute;right:0;bottom:0;width:46%;aspect-ratio:1;border-radius:50%;overflow:hidden;border:6px solid var(--deep)}
+.portrait img{width:100%;height:100%;object-fit:cover}
+.portrait .tag{position:absolute;left:-8%;bottom:20%;background:var(--ivory);color:var(--ink);padding:1rem 1.2rem;border-radius:14px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
+.portrait .tag b{font-family:Cormorant;font-size:2.4rem;font-weight:500;line-height:1;display:block;color:var(--teal)}
+.portrait .tag span{font-size:.66rem;letter-spacing:.2em;text-transform:uppercase}
+.scroll{position:absolute;left:5vw;bottom:34px;z-index:2;font-size:.66rem;letter-spacing:.3em;color:#9fb6bd;display:flex;align-items:center;gap:.8rem}
+.scroll::before{content:"";width:46px;height:1px;background:#9fb6bd}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.portrait{max-width:300px;margin:0 auto}.scroll{display:none}}
+
+/* LOGOS */
+.clients{background:var(--stone);padding:34px 0;overflow:hidden;white-space:nowrap;border-bottom:1px solid var(--line)}
+.clients div{display:inline-flex;gap:4rem;animation:mq 46s linear infinite;font-family:Cormorant;font-size:1.6rem;font-style:italic;color:#7d8487}
+.clients div b{font-family:Manrope;font-style:normal;font-size:.62rem;letter-spacing:.3em;color:var(--teal2);align-self:center;font-weight:600}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* MANIFESTO */
+.mani{display:grid;grid-template-columns:.9fr 1.1fr;gap:5rem;align-items:center}
+.vals{display:grid;gap:1rem;margin-top:2rem}
+.val{display:grid;grid-template-columns:56px 1fr;gap:1.2rem;padding:1.4rem 0;border-top:1px solid var(--line)}
+.val b{font-family:Cormorant;font-size:2.4rem;font-weight:400;color:var(--teal2);line-height:1}
+.val h3{font-size:1.65rem;margin-bottom:.3rem}
+.val p{color:var(--muted);font-size:.95rem}
+.mani .ph{border-radius:6px;overflow:hidden;aspect-ratio:4/5}
+.mani .ph img{width:100%;height:100%;object-fit:cover}
+@media(max-width:900px){.mani{grid-template-columns:1fr}}
+
+/* TEAR-OFF SERVICES */
+.tear{background:var(--teal);color:#fff;overflow:hidden}
+.tear .kick{color:var(--sky)}.tear h2 em{color:var(--sky)}.tear .lead{color:#c6d6db}
+.board{display:grid;grid-template-columns:.9fr 1.1fr;gap:4rem;align-items:start;margin-top:3rem}
+.flyer{background:#fdfbf7;color:var(--ink);padding:2.4rem 2rem 0;border-radius:4px;box-shadow:0 40px 60px -30px rgba(0,0,0,.6);transform:rotate(-1.5deg);position:relative}
+.flyer::before{content:"";position:absolute;top:-10px;left:50%;width:18px;height:18px;margin-left:-9px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#f4a98d,var(--coral));box-shadow:0 4px 8px rgba(0,0,0,.3)}
+.flyer h3{font-size:2.6rem;text-align:center;line-height:1}
+.flyer .hand{font-family:Caveat;font-size:1.5rem;text-align:center;color:var(--teal2);margin:.2rem 0 1.6rem}
+.tabs{display:grid;grid-template-columns:repeat(5,1fr);border-top:2px dashed #cfc8bb}
+.tabs button{writing-mode:vertical-rl;transform:rotate(180deg);height:150px;font:600 .68rem Manrope;letter-spacing:.24em;text-transform:uppercase;background:#fdfbf7;border:0;border-left:1px dashed #cfc8bb;cursor:pointer;color:var(--ink);transition:transform .5s cubic-bezier(.3,1.5,.5,1),opacity .4s}
+.tabs button:first-child{border-left:0}
+.tabs button:hover{background:#f2ede4}
+.tabs button.torn{transform:rotate(180deg) translateY(-26px) rotate(-8deg);opacity:.25}
+.detail{min-height:380px}
+.detail .n{font-family:Cormorant;font-size:6rem;line-height:.8;color:rgba(255,255,255,.14)}
+.detail h3{font-size:2.8rem;margin:.4rem 0 1rem}
+.detail p{color:#d7e3e7;max-width:48ch}
+.detail ul{list-style:none;margin-top:1.4rem;display:flex;flex-wrap:wrap;gap:.5rem}
+.detail li{border:1px solid rgba(255,255,255,.3);padding:.45rem 1rem;border-radius:99px;font-size:.82rem}
+.picked{margin-top:2rem;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--sky)}
+@media(max-width:900px){.board{grid-template-columns:1fr}}
+
+/* PROCESS / STRATEGY DOC */
+.doc{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.paper{background:#fff;border-radius:4px;box-shadow:0 40px 70px -40px rgba(20,56,69,.5);padding:2.6rem 2.4rem;position:relative;border:1px solid var(--line)}
+.paper .t{font-family:Cormorant;font-size:2.4rem;line-height:1}
+.paper .sub{font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin-bottom:1.6rem}
+.ruler{position:absolute;right:-18px;top:30px;bottom:30px;width:34px;background:repeating-linear-gradient(#fff 0 9px,#c9c2b6 9px 10px) right/12px 100% no-repeat,#f7f4ee;border:1px solid var(--line);border-radius:4px}
+.step{display:grid;grid-template-columns:40px 1fr;gap:1rem;padding:1rem 0;border-top:1px solid #eee8de;opacity:.35;transition:opacity .6s}
+.step.on{opacity:1}
+.step i{width:32px;height:32px;border-radius:50%;border:1px solid var(--teal2);display:grid;place-items:center;font-style:normal;font-size:.8rem;color:var(--teal2);transition:.5s}
+.step.on i{background:var(--teal2);color:#fff}
+.step b{font-weight:600;display:block}
+.step span{font-size:.9rem;color:var(--muted)}
+@media(max-width:900px){.doc{grid-template-columns:1fr}.ruler{display:none}}
+
+/* WORK */
+.cases{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:3rem}
+.case{text-decoration:none;display:block}
+.case .im{aspect-ratio:4/5;overflow:hidden;border-radius:4px;background:var(--stone)}
+.case img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.case:hover img{transform:scale(1.05)}
+.case small{display:block;margin-top:1.1rem;font-size:.66rem;letter-spacing:.26em;text-transform:uppercase;color:var(--teal2);font-weight:600}
+.case h3{font-size:1.9rem;margin:.3rem 0}
+.case p{color:var(--muted);font-size:.92rem}
+@media(max-width:900px){.cases{grid-template-columns:1fr}}
+
+/* CULTURE */
+.cult{background:var(--stone)}
+.mosaic{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:10px;margin-top:3rem}
+.mosaic figure{overflow:hidden;border-radius:4px}
+.mosaic img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s}
+.mosaic figure:hover img{transform:scale(1.06)}
+.mosaic figure:nth-child(1){grid-row:span 2}
+.mosaic figure:nth-child(4){grid-column:span 2}
+.mosaic .five{grid-row:span 2;background:var(--deep);color:#fff;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:1.4rem}
+.five b{font-family:Cormorant;font-size:7rem;line-height:.8;background:linear-gradient(135deg,var(--coral),var(--sky));-webkit-background-clip:text;background-clip:text;color:transparent}
+.five span{font-size:.7rem;letter-spacing:.3em;text-transform:uppercase;margin-top:.8rem}
+@media(max-width:900px){.mosaic{grid-template-columns:1fr 1fr;grid-auto-rows:180px}.mosaic figure:nth-child(4){grid-column:span 1}}
+
+/* CAREERS */
+.careers{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-top:2.4rem}
+.role{border:1px solid var(--line);border-radius:6px;padding:2rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;transition:.35s;text-decoration:none;background:#fff}
+.role:hover{border-color:var(--teal2);transform:translateY(-4px)}
+.role h3{font-size:1.8rem}
+.role span{font-size:.8rem;color:var(--muted)}
+.role i{font-style:normal;font-size:1.4rem;color:var(--teal2)}
+@media(max-width:760px){.careers{grid-template-columns:1fr}}
+
+/* CONTACT */
+.contact{background:var(--deep);color:#fff;text-align:center;overflow:hidden}
+.contact .rings{right:auto;left:50%;transform:translate(-50%,-50%);top:50%}
+.contact .wrap{position:relative;z-index:2}
+.contact .kick{color:var(--sky)}
+.contact h2 em{color:var(--sky)}
+.contact h2{font-size:clamp(3rem,8vw,7rem)}
+.contact p{color:#c6d6db;max-width:44ch;margin:0 auto 2.4rem}
+.contact .btn.fill{background:#fff;color:var(--deep);border-color:#fff}
+.contact .btn{color:#fff}
+.addr{display:flex;justify-content:center;gap:3rem;flex-wrap:wrap;margin-top:3.4rem;font-size:.85rem;color:#a9c0c7}
+.addr b{display:block;font-size:.64rem;letter-spacing:.28em;text-transform:uppercase;color:var(--sky);margin-bottom:.3rem;font-weight:600}
+footer{background:#0f2b35;color:#87a1a8;padding:28px 5vw 100px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;font-size:.78rem}
+.mbar{display:none}
+@media(max-width:760px){section{padding:90px 0}.mbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;bottom:0;left:0;right:0;z-index:60;background:var(--ivory);border-top:1px solid var(--line)}.mbar a{padding:1rem 0;text-align:center;text-decoration:none;font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600}.mbar a:last-child{background:var(--teal);color:#fff}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.hero h1 .w span{transform:none}.step{opacity:1}}
+</style>
+</head>
+<body>
+<nav id="nav">
+ <a class="logo" href="#top">STRA<span>T</span>EGIE</a>
+ <ul><li><a href="#approach">Approach</a></li><li><a href="#services">Services</a></li><li><a href="#work">Work</a></li><li><a href="#culture">Culture</a></li><li><a href="#careers">Careers</a></li></ul>
+ <a class="btn" href="#contact">Start a project</a>
+</nav>
+
+<header class="hero" id="top">
+ <div class="glow"></div>
+ <div class="rings" id="rings"></div>
+ <div class="wrap">
+  <div>
+   <span class="kick">Tailored marketing solutions · Sioux Falls, SD</span>
+   <h1><span class="w"><span>Marketing,</span></span><br><span class="w"><span><em>tailored</em> to</span></span><br><span class="w"><span>how you grow.</span></span></h1>
+   <p>We create tailored marketing strategies for growth-focused companies. Not cookie-cutter. Built around your goals, your audience and your numbers.</p>
+   <div style="display:flex;gap:.8rem;flex-wrap:wrap"><a class="btn fill" href="#contact">Start a project →</a><a class="btn" href="#services">Take what you need</a></div>
+  </div>
+  <div class="portrait"><div class="a"><img src="images/consulting.jpg" alt="Strategie team in a strategy session"></div><div class="b"><img src="images/your-strategy.jpg" alt="A tailored strategy document"></div><div class="tag"><b>5 yrs</b><span>2021 – 2026</span></div></div>
+ </div>
+ <span class="scroll">SCROLL</span>
+</header>
+
+<div class="clients" aria-label="Clients"><div id="cl"></div></div>
+
+<section id="approach">
+ <div class="wrap mani">
+  <div class="ph rv"><img src="images/glass-room.jpg" alt="The Strategie team working in their glass meeting room" loading="lazy"></div>
+  <div>
+   <span class="kick rv">We aren't just an agency</span>
+   <h2 class="rv">We're your <em>marketing team.</em></h2>
+   <p class="lead rv">A lean team of strategists, creatives and builders, working as an extension of yours. We don't let AI dim our creativity.</p>
+   <div class="vals">
+    <div class="val rv"><b>i</b><div><h3>Clear marketing strategies</h3><p>Every channel tied to a goal you can measure, so you always know what's working and why.</p></div></div>
+    <div class="val rv"><b>ii</b><div><h3>Custom, not cookie-cutter</h3><p>No templates. Your plan is built for your industry, your customers and your stage of growth.</p></div></div>
+    <div class="val rv"><b>iii</b><div><h3>The art and science of marketing</h3><p>Creative that people remember, backed by the data that proves it.</p></div></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="tear" id="services">
+ <div class="wrap">
+  <span class="kick rv">Services</span>
+  <h2 class="rv">Take what <em>you need.</em></h2>
+  <p class="lead rv">Tear off a tab. Pick one service, or a few. We'll build the plan around them.</p>
+  <div class="board">
+   <div class="flyer rv"><h3>Take what you need</h3><div class="hand">take some marketing love</div><div class="tabs" id="tabs"></div></div>
+   <div class="detail rv" id="detail" aria-live="polite"></div>
+  </div>
+ </div>
+</section>
+
+<section id="process">
+ <div class="wrap doc">
+  <div>
+   <span class="kick rv">How we work</span>
+   <h2 class="rv">Your strategy, <em>measured twice.</em></h2>
+   <p class="lead rv">Every engagement starts with a written strategy, not a guess. Here's how it comes together.</p>
+   <a class="btn fill rv" href="#contact" style="margin-top:2rem">Book a strategy call →</a>
+  </div>
+  <div class="paper rv" id="paper"><div class="ruler"></div><div class="t">Your Strategy</div><div class="sub">Prepared by Strategie</div>
+   <div class="step"><i>1</i><div><b>Discovery</b><span>Your goals, audience, competitors and current numbers.</span></div></div>
+   <div class="step"><i>2</i><div><b>Strategy &amp; channel plan</b><span>Organic social, paid ads, email and web, each with a job to do.</span></div></div>
+   <div class="step"><i>3</i><div><b>Content days &amp; creative</b><span>Shoots, graphic design and content calendars built a month ahead.</span></div></div>
+   <div class="step"><i>4</i><div><b>Launch</b><span>Campaigns, ads and site updates go live together.</span></div></div>
+   <div class="step"><i>5</i><div><b>Analytics &amp; reporting</b><span>Monthly reports and annual reviews, then we tune and repeat.</span></div></div>
+  </div>
+ </div>
+</section>
+
+<section id="work" style="padding-top:40px">
+ <div class="wrap">
+  <span class="kick rv">Selected work</span>
+  <h2 class="rv">Case studies <em>in growth.</em></h2>
+  <div class="cases">
+   <a class="case rv" href="#contact"><div class="im"><img src="images/web-launch.jpg" alt="B&G Milkyway website on laptop, tablet and phone" loading="lazy"></div><small>Website launch</small><h3>B &amp; G Milkyway</h3><p>A new website for a Sioux Falls favourite: good food, served by good people.</p></a>
+   <a class="case rv" href="#contact"><div class="im"><img src="images/content-days.jpg" alt="Content day planning notebook and phone" loading="lazy"></div><small>Content &amp; social</small><h3>Content days</h3><p>Personable connection, captured on shoot days and planned into the month.</p></a>
+   <a class="case rv" href="#contact"><div class="im"><img src="images/notebook.jpg" alt="Email marketing plan sketch" loading="lazy"></div><small>Email marketing</small><h3>Measurable results &amp; insights</h3><p>Email that reaches your audience, with reporting that shows what it earned.</p></a>
+  </div>
+ </div>
+</section>
+
+<section class="cult" id="culture">
+ <div class="wrap">
+  <span class="kick rv">Five years of Strategie</span>
+  <h2 class="rv">Your brand <em>is brewing.</em></h2>
+  <div class="mosaic">
+   <figure class="rv"><img src="images/sign-150.jpg" alt="Strategie sign at 150" loading="lazy"></figure>
+   <figure class="rv"><img src="images/brewing.jpg" alt="Coffee cups reading your brand is brewing" loading="lazy"></figure>
+   <figure class="rv"><img src="images/hats.jpg" alt="Strategie Creative Minds Club caps" loading="lazy"></figure>
+   <figure class="rv"><img src="images/team-room.jpg" alt="Team meeting in the glass room" loading="lazy"></figure>
+   <div class="five rv"><b>5</b><span>Years · 2021–2026</span></div>
+   <figure class="rv"><img src="images/dog-wall.jpg" alt="The office dog wall" loading="lazy"></figure>
+   <figure class="rv"><img src="images/calendars.jpg" alt="Content calendar" loading="lazy"></figure>
+  </div>
+ </div>
+</section>
+
+<section id="careers">
+ <div class="wrap">
+  <span class="kick rv">Careers</span>
+  <h2 class="rv">Join the <em>Creative Minds Club.</em></h2>
+  <p class="lead rv">We're growing. If you love the art and science of marketing, we'd love to meet you.</p>
+  <div class="careers">
+   <a class="role rv" href="mailto:sara@strategiellc.com?subject=Website%20Developer%20%26%20Designer"><div><h3>Website Developer &amp; Designer</h3><span>Sioux Falls · Send your résumé to Sara</span></div><i>→</i></a>
+   <a class="role rv" href="mailto:sara@strategiellc.com?subject=Graphic%20Designer"><div><h3>Graphic Designer</h3><span>Sioux Falls · Send your résumé to Sara</span></div><i>→</i></a>
+  </div>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="rings" id="rings2"></div>
+ <div class="wrap">
+  <span class="kick rv">Let's talk</span>
+  <h2 class="rv">Ready to <em>grow?</em></h2>
+  <p class="rv">Tell us where you are and where you want to be. We'll come back with a plan.</p>
+  <div class="rv" style="display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap"><a class="btn fill" href="mailto:info@strategiellc.com?subject=New%20project%20enquiry">info@strategiellc.com</a><a class="btn" href="tel:+15072275620">(507) 227-5620</a></div>
+  <div class="addr rv"><div><b>Studio</b>701 N Phillips Ave, Suite 150<br>Sioux Falls, SD 57104</div><div><b>Social</b><a href="https://www.instagram.com/strategiellc" target="_blank" rel="noopener">@strategiellc</a></div></div>
+ </div>
+</section>
+<footer><span>© Strategie LLC · Tailored Marketing Solutions</span><span>Demo concept by Codzo · images from @strategiellc</span></footer>
+<div class="mbar"><a href="tel:+15072275620">Call</a><a href="#contact">Start a project</a></div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+['#rings','#rings2'].forEach(id=>$(id).innerHTML=Array.from({length:9},(_,i)=>`<i style="--s:${i*5.5}%;--d:${-i*.8}s"></i>`).join(''));
+setTimeout(()=>$('.hero').classList.add('go'),200);$$('.hero h1 .w span').forEach((s,i)=>s.style.transitionDelay=(.2+i*.14)+'s');
+const C=['Burwell Material Handling','Climate Systems Inc.','Era Health','Innov8 Outdoors','Startup Sioux Falls','Thermo Bond','B & G Milkyway','Flywheel.ag'];
+$('#cl').innerHTML=[...C,...C].map(c=>`<span>${c}</span><b>◦</b>`).join('');
+
+const S=[['Strategy','Strategy & consulting','We start with the plan. Market and competitor research, positioning and a written strategy that tells every channel what it\'s for.',['Brand positioning','Audience research','Annual planning','Consulting']],
+['Social media','Social media & ads','Organic content that sounds like you, and paid social that reaches the people most likely to buy.',['Content calendars','Community management','Social media ads','Content days']],
+['Branding','Creative & graphic design','Logos, brand identities and the everyday design that keeps you looking consistent everywhere.',['Logo & identity','Brand photos','Print & digital','Merch']],
+['Website','Web design & development','Fast, considered websites that turn your marketing into enquiries, from new builds to redesigns and landing pages.',['Web design','Development','Landing pages','Ongoing care']],
+['Design','Advertising & email','Google Ads, programmatic & CTV, and email marketing, with reporting you can actually read.',['Google Ads','Programmatic & CTV','Email marketing','Analytics']]];
+const torn=new Set();
+$('#tabs').innerHTML=S.map((s,i)=>`<button data-i="${i}">${s[0]}</button>`).join('');
+function show(i){const s=S[i];$('#detail').innerHTML=`<div class="n">0${i+1}</div><h3>${s[1]}</h3><p>${s[2]}</p><ul>${s[3].map(x=>'<li>'+x+'</li>').join('')}</ul><p class="picked">${torn.size?'You\'ve taken: '+[...torn].map(t=>S[t][0]).join(' · '):''}</p>`}
+$$('#tabs button').forEach(b=>b.onclick=()=>{const i=+b.dataset.i;torn.has(i)?torn.delete(i):torn.add(i);b.classList.toggle('torn',torn.has(i));show(i)});show(0);
+
+const steps=$$('.step');const po=new IntersectionObserver(es=>{if(es[0].isIntersecting){steps.forEach((s,i)=>setTimeout(()=>s.classList.add('on'),300+i*450));po.disconnect()}},{threshold:.4});po.observe($('#paper'));
+addEventListener('scroll',()=>$('#nav').classList.toggle('solid',scrollY>60),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+$$('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

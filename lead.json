@@ -1252,5 +1252,37 @@
     "demo_path": "sites/social-media-2-evolve/",
     "demo_url": "https://business-red-ten.vercel.app/social-media-2-evolve/",
     "status": "draft"
+  },
+  {
+    "slug": "strategie-llc",
+    "business": "Strategie LLC",
+    "trade": "Marketing agency",
+    "town": "Sioux Falls",
+    "region": "South Dakota",
+    "country": "USA",
+    "address": "701 N Phillips Ave, Suite 150, Sioux Falls, SD 57104",
+    "phone": "(507) 227-5620",
+    "email": "info@strategiellc.com; careers: sara@strategiellc.com",
+    "instagram": "https://www.instagram.com/strategiellc",
+    "rating": null,
+    "review_count": null,
+    "hours": null,
+    "maps_link": null,
+    "plus_code": null,
+    "website_status": "has_website",
+    "website_status_note": "WordPress (likely Bricks) strategiellc.com: case studies are titles only with no results; three value cards link to '#'; all service cards go to one /services/ page; client logos lack alt text; meta keyword typo 'website deisng'; og:title 'Home'; no testimonials/team bios on homepage.",
+    "services": [
+      "Strategy & consulting",
+      "Social media & ads",
+      "Google Ads, programmatic & CTV",
+      "Email marketing",
+      "Creative & graphic design",
+      "Web design & development"
+    ],
+    "reviews": null,
+    "notes": "Founder Tanna Soukup, creative partner Sara (saradlum). Hiring Website Developer & Designer + Graphic Designer: PARTNER pitch, Codzo as white-label dev team. US B2B: CAN-SPAM, include opt-out line.",
+    "demo_path": "sites/strategie-llc/",
+    "demo_url": "https://business-red-ten.vercel.app/strategie-llc/",
+    "status": "draft"
   }
 ]
