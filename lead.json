@@ -1218,5 +1218,39 @@
     "demo_path": "sites/ears-motorsport/",
     "demo_url": "https://business-red-ten.vercel.app/ears-motorsport/",
     "status": "draft"
+  },
+  {
+    "slug": "social-media-2-evolve",
+    "business": "Social Media 2 Evolve (SM2E)",
+    "trade": "Social media agency (solo: Jack Jinks)",
+    "town": "Birmingham / Black Country area",
+    "region": "West Midlands",
+    "country": "UK",
+    "address": null,
+    "phone": "07539 257 161 (WhatsApp)",
+    "email": null,
+    "instagram": "https://www.instagram.com/socialmedia2evolve",
+    "rating": null,
+    "review_count": null,
+    "hours": null,
+    "maps_link": null,
+    "plus_code": null,
+    "website_status": "none",
+    "website_status_note": "No website found; IG bio link points to a YouTube video. Lists 'Website Creation & Support' / 'Website design, redesign, landing pages, SEO basics' as a service.",
+    "services": [
+      "Social media management",
+      "Content creation",
+      "Strategy",
+      "Paid ads",
+      "Influencer & UGC",
+      "Logos, posters, flyers",
+      "Website creation & support",
+      "Recruitment (Social Care 2 Recruit)"
+    ],
+    "reviews": null,
+    "notes": "PARTNER pitch, not client: offer Codzo as white-label web/dev partner for his clients instead of freelancers. Sole trader: DM/WhatsApp first (PECR), email via IG contact info. Demo shows his own agency site with 'Websites, built with our dev partner'.",
+    "demo_path": "sites/social-media-2-evolve/",
+    "demo_url": "https://business-red-ten.vercel.app/social-media-2-evolve/",
+    "status": "draft"
   }
 ]

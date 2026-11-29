@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Social Media 2 Evolve · Time 2 Evolve Your Social Media</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Social Media 2 Evolve with Jack Jinks. Social media management, content creation, paid ads, UGC campaigns and websites for local businesses. Message for a free chat.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Caveat:wght@600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1a1464;--blue:#2e2ab8;--violet:#6b3fd8;--pink:#ec3fa0;--pink2:#ff7cc4;--ink:#0f0d2b;--paper:#f7f5ff;--muted:#6c6893;--line:#e3dff7}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.6;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(1200px,92vw);margin:0 auto}
+h1,h2,h3{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;letter-spacing:-.03em;line-height:.98}
+h2{font-size:clamp(2.3rem,5.4vw,4.4rem);margin:.6rem 0 1rem}
+.grad{background:linear-gradient(90deg,var(--blue),var(--violet) 45%,var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+.kick{display:inline-block;font-size:.74rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--pink);background:#ffe6f4;padding:.4rem .8rem;border-radius:99px}
+.lead{color:var(--muted);max-width:56ch;font-size:1.06rem}
+.hand{font-family:Caveat,cursive}
+section{padding:120px 0;position:relative}
+.rv{opacity:0;transform:translateY(30px) scale(.98);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:1rem 1.6rem;border-radius:99px;font-weight:600;text-decoration:none;border:2px solid var(--navy);color:var(--navy);transition:.25s;background:none;cursor:pointer;font-family:inherit;font-size:.95rem}
+.btn.fill{background:linear-gradient(90deg,var(--blue),var(--pink));color:#fff;border-color:transparent;box-shadow:0 14px 30px -12px rgba(236,63,160,.6)}
+.btn:hover{transform:translateY(-3px)}
+.btn.wa{background:#25d366;border-color:#25d366;color:#fff}
+
+/* NAV */
+nav{position:fixed;top:12px;left:50%;transform:translateX(-50%);z-index:50;width:min(1200px,94vw);display:flex;justify-content:space-between;align-items:center;padding:10px 12px 10px 20px;border-radius:99px;background:rgba(255,255,255,.75);backdrop-filter:blur(14px);box-shadow:0 10px 30px -18px rgba(26,20,100,.5);border:1px solid rgba(255,255,255,.8)}
+.logo{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;line-height:.82;text-decoration:none;display:flex;align-items:center;gap:.35rem}
+.logo .t{font-size:.82rem;letter-spacing:.02em}
+.logo .t span{display:block}
+.logo .t span:nth-child(1){color:var(--navy)}.logo .t span:nth-child(2){color:var(--pink2);font-weight:600}.logo .t span:nth-child(3){color:var(--navy)}
+.logo b{font-size:2.1rem;background:linear-gradient(var(--pink),var(--blue));-webkit-background-clip:text;background-clip:text;color:transparent}
+nav ul{display:flex;gap:1.8rem;list-style:none;font-size:.9rem;font-weight:500}
+nav ul a{text-decoration:none;opacity:.75}nav ul a:hover{opacity:1;color:var(--pink)}
+nav .btn{padding:.65rem 1.1rem;font-size:.85rem}
+@media(max-width:900px){nav ul{display:none}}
+
+/* HERO */
+.hero{padding:150px 0 90px;overflow:hidden;background:radial-gradient(ellipse at 85% 20%,#ffd9ef 0,transparent 45%),radial-gradient(ellipse at 10% 80%,#dcd6ff 0,transparent 50%),var(--paper)}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center}
+.hero h1{font-size:clamp(3.2rem,8vw,7rem)}
+.hero h1 .num{display:inline-block;background:linear-gradient(var(--pink),var(--blue));-webkit-background-clip:text;background-clip:text;color:transparent;animation:wob 3s ease-in-out infinite}
+@keyframes wob{50%{transform:rotate(-8deg) scale(1.08)}}
+.hero p{margin:1.4rem 0 2rem}
+.ctas{display:flex;gap:.8rem;flex-wrap:wrap}
+.trust{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:2.2rem;font-size:.88rem;color:var(--muted)}
+.trust b{display:block;font-family:"Bricolage Grotesque",sans-serif;font-size:1.8rem;color:var(--navy);line-height:1}
+/* phone */
+.phone{position:relative;width:min(320px,74vw);aspect-ratio:9/18.5;margin:0 auto;border-radius:44px;background:#0f0d2b;padding:12px;box-shadow:0 50px 80px -30px rgba(26,20,100,.6),inset 0 0 0 2px #2c2860}
+.screen{width:100%;height:100%;border-radius:34px;overflow:hidden;background:#fff;position:relative}
+.ig{position:absolute;inset:0;display:flex;flex-direction:column}
+.igtop{display:flex;align-items:center;gap:.5rem;padding:30px 12px 8px;font-weight:600;font-size:.8rem;border-bottom:1px solid #eee;background:#fff;position:relative;z-index:2}
+.igtop i{width:26px;height:26px;border-radius:50%;background:url(images/squad.jpg) center 20%/cover;box-shadow:0 0 0 2px #fff,0 0 0 4px var(--pink)}
+.feed{flex:1;overflow:hidden;position:relative}
+.feedin{position:absolute;left:0;right:0;top:0;animation:feed 26s linear infinite}
+@keyframes feed{to{transform:translateY(-50%)}}
+.post{padding-bottom:10px}
+.post img{width:100%;aspect-ratio:355/430;object-fit:cover}
+.post .act{display:flex;gap:10px;padding:8px 10px 2px;font-size:1rem}
+.post .lk{font-size:.7rem;font-weight:600;padding:0 10px}
+.heart{position:absolute;font-size:1.6rem;pointer-events:none;animation:up 2.4s ease-out forwards;z-index:3}
+@keyframes up{to{transform:translateY(-220px) scale(1.4);opacity:0}}
+.notif{position:absolute;left:-18%;top:22%;background:#fff;border-radius:16px;padding:.7rem 1rem;box-shadow:0 18px 40px -16px rgba(26,20,100,.45);font-size:.8rem;display:flex;gap:.6rem;align-items:center;animation:float 4s ease-in-out infinite;z-index:4}
+.notif.b{left:auto;right:-16%;top:62%;animation-delay:-2s}
+.notif b{font-size:1.3rem}
+@keyframes float{50%{transform:translateY(-12px)}}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.notif{left:-4%}.notif.b{right:-4%}}
+
+/* SOUND FAMILIAR */
+.say{background:var(--navy);color:#fff;overflow:hidden}
+.say .kick{background:rgba(255,255,255,.1);color:var(--pink2)}
+.say .lead{color:#c9c4f2}
+.bubbles{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;margin-top:3rem}
+.bub{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:26px;padding:1.6rem;cursor:pointer;transition:.4s;position:relative;min-height:170px}
+.bub:hover{background:rgba(255,255,255,.1)}
+.bub .q{font-family:"Bricolage Grotesque";font-weight:800;font-size:1.7rem;line-height:1.1}
+.bub .q::before{content:"“";color:var(--pink2)}
+.bub .q::after{content:"”";color:var(--pink2)}
+.bub .a{max-height:0;overflow:hidden;transition:max-height .6s,margin .4s;color:#dcd8ff}
+.bub.open{background:linear-gradient(135deg,rgba(46,42,184,.6),rgba(236,63,160,.45));border-color:transparent}
+.bub.open .a{max-height:160px;margin-top:.8rem}
+.bub .tap{position:absolute;right:1.4rem;bottom:1.2rem;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--pink2)}
+.bub.open .tap{display:none}
+@media(max-width:760px){.bubbles{grid-template-columns:1fr}}
+
+/* SERVICES */
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:3rem}
+.sv{background:#fff;border:1px solid var(--line);border-radius:26px;padding:1.8rem;transition:.35s;position:relative;overflow:hidden}
+.sv::before{content:"";position:absolute;inset:auto -30% -60% auto;width:180px;height:180px;border-radius:50%;background:radial-gradient(circle,rgba(236,63,160,.18),transparent 70%);transition:.5s}
+.sv:hover{transform:translateY(-6px);box-shadow:0 30px 50px -30px rgba(26,20,100,.45)}
+.sv:hover::before{transform:scale(1.8)}
+.sv .ic{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;font-size:1.5rem;background:linear-gradient(135deg,#ece9ff,#ffe6f4);margin-bottom:1.2rem}
+.sv h3{font-size:1.45rem;margin-bottom:.5rem}
+.sv p{color:var(--muted);font-size:.94rem}
+.sv.web{background:linear-gradient(135deg,var(--blue),var(--violet) 60%,var(--pink));color:#fff;border:0}
+.sv.web p{color:#efeaff}
+.sv.web .ic{background:rgba(255,255,255,.18)}
+.sv.web .pw{display:inline-block;margin-top:1rem;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;background:rgba(255,255,255,.2);padding:.35rem .7rem;border-radius:99px}
+@media(max-width:900px){.svc{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.svc{grid-template-columns:1fr}}
+
+/* PLANNER */
+.plan{background:linear-gradient(180deg,var(--paper),#efeaff)}
+.pg{display:grid;grid-template-columns:.6fr 1.4fr;gap:3rem;margin-top:2.6rem;align-items:start}
+.ch{display:flex;flex-wrap:wrap;gap:.5rem;margin:.6rem 0 1.4rem}
+.ch button{padding:.65rem 1.1rem;border-radius:99px;border:1.5px solid var(--line);background:#fff;font:500 .9rem Inter;cursor:pointer;transition:.2s;color:var(--ink)}
+.ch button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.lab{font-size:.74rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:.5rem}
+.day{background:#fff;border-radius:18px;padding:.9rem .7rem;min-height:170px;border:1px solid var(--line);display:flex;flex-direction:column;gap:.5rem;animation:pop .5s both}
+@keyframes pop{from{opacity:0;transform:translateY(14px)}}
+.day b{font-size:.72rem;letter-spacing:.12em;color:var(--muted)}
+.day .pf{font-size:1.2rem}
+.day .ty{font-size:.66rem;font-weight:600;text-transform:uppercase;letter-spacing:.08em;padding:.2rem .45rem;border-radius:6px;align-self:flex-start}
+.day p{font-size:.8rem;line-height:1.35}
+.day.rest{background:transparent;border-style:dashed;justify-content:center;align-items:center;color:var(--muted);font-size:.8rem;text-align:center}
+@media(max-width:900px){.pg{grid-template-columns:1fr}.cal{grid-template-columns:repeat(2,1fr)}.day{min-height:auto}}
+
+/* WORK */
+.work{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:3rem}
+.work figure{position:relative;border-radius:20px;overflow:hidden;cursor:zoom-in;aspect-ratio:355/475;background:#ddd}
+.work img{width:100%;height:100%;object-fit:cover;transition:transform 1s}
+.work figure:hover img{transform:scale(1.06)}
+.work figcaption{position:absolute;left:.7rem;bottom:.7rem;background:rgba(255,255,255,.92);border-radius:99px;padding:.3rem .8rem;font-size:.74rem;font-weight:600}
+@media(max-width:900px){.work{grid-template-columns:1fr 1fr}}
+
+/* ABOUT */
+.about{display:grid;grid-template-columns:.9fr 1.1fr;gap:4rem;align-items:center}
+.stack{position:relative;aspect-ratio:1;max-width:460px;margin:0 auto;width:100%}
+.stack img{position:absolute;width:58%;border-radius:22px;box-shadow:0 30px 50px -24px rgba(26,20,100,.5);border:6px solid #fff;aspect-ratio:355/475;object-fit:cover}
+.stack img:nth-child(1){left:0;top:6%;transform:rotate(-6deg)}
+.stack img:nth-child(2){right:0;top:0;transform:rotate(5deg)}
+.stack .sticky{position:absolute;left:28%;bottom:0;background:#fff59d;padding:1rem 1.2rem;font-family:Caveat;font-size:1.5rem;transform:rotate(-3deg);box-shadow:0 14px 24px -14px rgba(0,0,0,.4);line-height:1.1;z-index:2}
+.lessons{list-style:none;margin:1.6rem 0;display:grid;gap:.7rem}
+.lessons li{display:flex;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:18px;padding:1rem 1.2rem}
+.lessons b{font-family:"Bricolage Grotesque";font-size:1.8rem;line-height:1;background:linear-gradient(var(--pink),var(--blue));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lessons span{font-size:.95rem}
+.lessons strong{display:block}
+@media(max-width:900px){.about{grid-template-columns:1fr}}
+
+/* CTA */
+.cta{background:linear-gradient(135deg,var(--navy),var(--blue) 55%,var(--pink));color:#fff;text-align:center;border-radius:40px;padding:clamp(3rem,7vw,6rem) 1.5rem;margin:0 auto;width:min(1200px,94vw);position:relative;overflow:hidden}
+.cta::before{content:"2";position:absolute;right:-2%;top:-30%;font-family:"Bricolage Grotesque";font-weight:800;font-size:28rem;opacity:.08;line-height:1}
+.cta h2{color:#fff}
+.cta p{color:#e7e3ff;max-width:46ch;margin:0 auto 2rem}
+.cta .ctas{justify-content:center}
+.cta .btn{border-color:#fff;color:#fff}
+.cta .num{font-family:"Bricolage Grotesque";font-weight:800;font-size:clamp(2rem,5vw,3.4rem);display:block;margin:1.4rem 0 0;text-decoration:none}
+footer{padding:60px 0 110px;text-align:center;color:var(--muted);font-size:.85rem}
+footer .soc{display:flex;justify-content:center;gap:.6rem;margin-bottom:1rem}
+footer .soc a{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:#fff;border:1px solid var(--line);text-decoration:none;font-weight:700;color:var(--navy)}
+.lb{position:fixed;inset:0;background:rgba(15,13,43,.92);z-index:90;display:none;place-items:center;cursor:zoom-out}
+.lb.on{display:grid}.lb img{max-width:90vw;max-height:86vh;border-radius:14px}
+.mbar{display:none}
+@media(max-width:760px){section{padding:85px 0}.mbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;bottom:0;left:0;right:0;z-index:60;background:#fff;border-top:1px solid var(--line)}.mbar a{padding:1rem 0;text-align:center;text-decoration:none;font-weight:600}.mbar a:last-child{background:#25d366;color:#fff}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<nav id="nav">
+ <a class="logo" href="#top" aria-label="Social Media 2 Evolve"><span class="t"><span>SOCIAL</span><span>MEDIA</span><span>EVOLVE</span></span><b>2</b></a>
+ <ul><li><a href="#say">Sound familiar?</a></li><li><a href="#services">Services</a></li><li><a href="#plan">Free planner</a></li><li><a href="#work">Work</a></li><li><a href="#about">About Jack</a></li></ul>
+ <a class="btn fill" href="https://wa.me/447539257161?text=Hi%20Jack%2C%20I%27d%20love%20a%20free%20chat%20about%20my%20social%20media">Free chat</a>
+</nav>
+
+<header class="hero" id="top">
+ <div class="wrap">
+  <div class="rv">
+   <span class="kick">Social media agency · Birmingham &amp; beyond</span>
+   <h1 style="margin-top:1.2rem">Time <span class="num">2</span> evolve your <span class="grad">social media.</span></h1>
+   <p class="lead">You've got a business to run. Social media shouldn't feel like another full-time job. Jack plans it, creates it, posts it and grows it, so you can take it off your to-do list.</p>
+   <div class="ctas"><a class="btn fill" href="#plan">Get a free week of post ideas →</a><a class="btn wa" href="https://wa.me/447539257161">💬 Message Jack</a></div>
+   <div class="trust"><div><b>3 yrs</b>running SM2E</div><div><b>10+ yrs</b>in sales, recruitment &amp; marketing</div><div><b>4</b>platforms covered</div></div>
+  </div>
+  <div class="rv" style="position:relative">
+   <div class="phone" id="phone"><div class="screen"><div class="ig"><div class="igtop"><i></i>socialmedia2evolve</div><div class="feed"><div class="feedin" id="feedin"></div></div></div></div></div>
+   <div class="notif"><b>❤️</b><div><strong>+128 likes</strong><br><span style="color:var(--muted)">on your latest reel</span></div></div>
+   <div class="notif b"><b>📩</b><div><strong>New enquiry</strong><br><span style="color:var(--muted)">"Are you free Saturday?"</span></div></div>
+  </div>
+ </div>
+</header>
+
+<section class="say" id="say">
+ <div class="wrap">
+  <span class="kick rv">Sound familiar?</span>
+  <h2 class="rv">What businesses say <span style="color:var(--pink2)">before they hire Jack.</span></h2>
+  <p class="lead rv">Tap the one that sounds like you.</p>
+  <div class="bubbles">
+   <div class="bub rv"><div class="q">I never know what to post</div><div class="a">A monthly content plan built around your business, your seasons and your customers. You'll always know what's going out and why.</div><span class="tap">Tap for the fix →</span></div>
+   <div class="bub rv"><div class="q">I don't have time</div><div class="a">Send Jack your raw photos from the day. He turns them into finished posts and reels, schedules them, and answers the comments.</div><span class="tap">Tap for the fix →</span></div>
+   <div class="bub rv"><div class="q">My views have gone quiet</div><div class="a">Consistency beats perfection. Regular posting, trends that fit your brand, and paid ads when you need a push.</div><span class="tap">Tap for the fix →</span></div>
+   <div class="bub rv"><div class="q">I need fresh ideas and direction</div><div class="a">Strategy, competitor research and campaigns that connect, from a World Cup squad shoot to a country-festival poster.</div><span class="tap">Tap for the fix →</span></div>
+  </div>
+ </div>
+</section>
+
+<section id="services">
+ <div class="wrap">
+  <span class="kick rv">What Jack does</span>
+  <h2 class="rv">Create. Connect. <span class="grad">Grow.</span></h2>
+  <div class="svc">
+   <div class="sv rv"><div class="ic">📅</div><h3>Social media management</h3><p>Content planning, scheduled posting and community engagement across Instagram, Facebook, TikTok and LinkedIn.</p></div>
+   <div class="sv rv"><div class="ic">🎬</div><h3>Content creation</h3><p>Photos, reels, TikToks, graphic design and branding assets, made from your real moments.</p></div>
+   <div class="sv rv"><div class="ic">🧭</div><h3>Strategy</h3><p>Social media and content strategy, audience research and competitor analysis.</p></div>
+   <div class="sv rv"><div class="ic">📣</div><h3>Paid ads &amp; UGC</h3><p>Paid social advertising, influencer and UGC campaigns, analytics and reporting.</p></div>
+   <div class="sv rv"><div class="ic">🎨</div><h3>Logos, posters &amp; flyers</h3><p>Event posters, menus and brand graphics, like the Tippity Green fireworks night.</p></div>
+   <div class="sv web rv"><div class="ic">🌐</div><h3>Websites &amp; landing pages</h3><p>Fast, mobile-first websites, redesigns and landing pages that turn your followers into enquiries and bookings.</p><span class="pw">Built with our dev partner</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="plan" id="plan">
+ <div class="wrap">
+  <span class="kick rv">Free tool</span>
+  <h2 class="rv">Plan. Post. Perform. <span class="grad">Repeat.</span></h2>
+  <p class="lead rv">Pick your business and get a free week of post ideas. Like it? Jack can make them for you.</p>
+  <div class="pg">
+   <div class="rv">
+    <span class="lab">Your business</span>
+    <div class="ch" id="biz"></div>
+    <span class="lab">Posts per week</span>
+    <div class="ch" id="freq"><button>3</button><button class="on">5</button><button>7</button></div>
+    <a class="btn wa" id="sendplan" target="_blank" rel="noopener">Send me this plan on WhatsApp</a>
+   </div>
+   <div class="cal" id="cal"></div>
+  </div>
+ </div>
+</section>
+
+<section id="work" style="padding-top:40px">
+ <div class="wrap">
+  <span class="kick rv">Recent work</span>
+  <h2 class="rv">For local businesses <span class="grad">&amp; good causes.</span></h2>
+  <div class="work" id="workg"></div>
+ </div>
+</section>
+
+<section id="about">
+ <div class="wrap about">
+  <div class="stack rv"><img src="images/three-things.jpg" alt="Jack Jinks at his laptop" loading="lazy"><img src="images/squad.jpg" alt="Jack in the Social Media Squad 2026 shirt" loading="lazy"><div class="sticky">Celebrating<br>3 years! 🎉</div></div>
+  <div>
+   <span class="kick rv">Meet Jack</span>
+   <h2 class="rv">Personal, friendly, <span class="grad">and on it.</span></h2>
+   <p class="lead rv">I'm Jack Jinks. I spent 10+ years in sales, recruitment and marketing before starting Social Media 2 Evolve. I take care of your account like it's my own. Three years in, here's what running SM2E has taught me:</p>
+   <ul class="lessons rv">
+    <li><b>1</b><span><strong>Consistency beats perfection</strong>Showing up and staying active makes a bigger difference than waiting for everything to be perfect.</span></li>
+    <li><b>2</b><span><strong>Every business needs a different approach</strong>What works for one client won't work for another.</span></li>
+    <li><b>3</b><span><strong>Relationships matter</strong>Genuine, long-term relationships built on clarity and trust.</span></li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section style="padding-top:20px">
+ <div class="cta rv">
+  <span class="kick" style="background:rgba(255,255,255,.15);color:#fff">Message me for a free chat</span>
+  <h2>Let's talk about your business.</h2>
+  <p>No pressure, no jargon. Tell Jack what you do and he'll tell you what he'd post first.</p>
+  <div class="ctas"><a class="btn wa" href="https://wa.me/447539257161">💬 WhatsApp Jack</a><a class="btn" href="https://www.instagram.com/socialmedia2evolve" target="_blank" rel="noopener">Instagram</a></div>
+  <a class="num" href="tel:+447539257161">07539 257 161</a>
+ </div>
+</section>
+
+<footer><div class="soc"><a href="https://www.instagram.com/socialmedia2evolve" aria-label="Instagram">IG</a><a href="#" aria-label="Facebook">f</a><a href="#" aria-label="TikTok">♪</a><a href="#" aria-label="LinkedIn">in</a></div>© Social Media 2 Evolve · Jack Jinks<br><span style="opacity:.7">Demo concept by Codzo · images from @socialmedia2evolve</span></footer>
+
+<div class="mbar"><a href="#plan">Free planner</a><a href="https://wa.me/447539257161">WhatsApp</a></div>
+<div class="lb" id="lb"><img id="lbi" alt=""></div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+/* feed */
+const F=['hire-me','fireworks','three-years','puppynutz','dogs-home','behind','water-mill','need-help'];
+const likes=[214,388,156,97,263,121,74,180];
+const posts=F.map((f,i)=>`<div class="post"><img src="images/${f}.jpg" alt=""><div class="act">♡ 💬 ➤</div><div class="lk">${likes[i]} likes</div></div>`).join('');
+$('#feedin').innerHTML=posts+posts;
+setInterval(()=>{const h=document.createElement('span');h.className='heart';h.textContent=['❤️','💜','🩷','🔥'][Math.floor(Math.random()*4)];h.style.left=(30+Math.random()*60)+'%';h.style.bottom='14%';$('#phone .screen').appendChild(h);setTimeout(()=>h.remove(),2400)},900);
+
+/* bubbles */
+$$('.bub').forEach(b=>b.onclick=()=>b.classList.toggle('open'));
+
+/* planner */
+const TY={Reel:['#ffe6f4','#c2187a'],Carousel:['#ece9ff','#3d32b8'],Story:['#e3f8ec','#1c8a4a'],Post:['#fff4d6','#a26a00'],Live:['#ffe3e3','#c62828']};
+const B={
+ 'Café / restaurant':[['Reel','Behind the pass: making today\'s special in 15 seconds'],['Post','Meet the team: who\'s making your coffee?'],['Story','Poll: sweet or savoury brunch?'],['Carousel','5 things on the menu regulars swear by'],['Reel','Friday night atmosphere, music on'],['Story','Weekend opening times + booking link'],['Post','Customer review of the week']],
+ 'Hair & beauty':[['Reel','Before → after transformation'],['Carousel','3 aftercare tips your stylist wishes you knew'],['Story','This week\'s open appointments'],['Post','Meet the stylist'],['Reel','Trend check: the cut everyone\'s asking for'],['Story','Q&A: ask us anything'],['Post','Client love: review + photo']],
+ 'Trades':[['Reel','Timelapse: start to finish on this week\'s job'],['Post','Before and after'],['Carousel','How to tell if you need a pro (5 signs)'],['Story','Where we\'re working this week'],['Reel','Day in the life on site'],['Post','Review from a happy customer'],['Story','Booking slots left this month']],
+ 'Events & venues':[['Post','Save the date: the big night'],['Reel','Last year\'s highlights in 20 seconds'],['Story','Countdown sticker: 7 days to go'],['Carousel','Ticket prices & what\'s included'],['Live','Behind the scenes on set-up day'],['Reel','The night itself, best moments'],['Post','Thank you + photo gallery']],
+ 'Retail / e-com':[['Reel','Unboxing the new drop'],['Carousel','How to style it 3 ways'],['Story','Poll: which colour next?'],['Post','Product spotlight'],['Reel','Packing orders: ASMR edition'],['Story','Limited stock: link in bio'],['Post','Customer photo of the week']]};
+let biz=Object.keys(B)[0],n=5;
+$('#biz').innerHTML=Object.keys(B).map((k,i)=>`<button class="${i?'':'on'}">${k}</button>`).join('');
+const D=['MON','TUE','WED','THU','FRI','SAT','SUN'],PF={Reel:'📱 IG + TikTok',Carousel:'📷 IG + LinkedIn',Story:'⭕ IG + FB',Post:'📘 FB + IG',Live:'🔴 IG Live'};
+const SLOTS={3:[0,2,4],5:[0,1,2,4,5],7:[0,1,2,3,4,5,6]};
+function plan(){const ideas=B[biz];let k=0;const lines=[];
+ $('#cal').innerHTML=D.map((d,i)=>{if(!SLOTS[n].includes(i))return`<div class="day rest" style="animation-delay:${i*.05}s"><b>${d}</b>Rest day 😴</div>`;const [t,p]=ideas[k++%ideas.length];lines.push(`${d}: ${t}, ${p}`);const c=TY[t];return`<div class="day" style="animation-delay:${i*.05}s"><b>${d}</b><span class="ty" style="background:${c[0]};color:${c[1]}">${t}</span><p>${p}</p><span class="pf" style="font-size:.66rem;color:var(--muted)">${PF[t]}</span></div>`}).join('');
+ $('#sendplan').href='https://wa.me/447539257161?text='+encodeURIComponent(`Hi Jack! I used your free planner (${biz}, ${n} posts a week):\n\n${lines.join('\n')}\n\nCould you make these for me?`)}
+function chips(id,f){$$('#'+id+' button').forEach(b=>b.onclick=()=>{$$('#'+id+' button').forEach(x=>x.classList.remove('on'));b.classList.add('on');f(b.textContent);plan()})}
+chips('biz',v=>biz=v);chips('freq',v=>n=+v);plan();
+
+/* work */
+const W=[['fireworks','Event poster · Tippity Green'],['dogs-home','Charity event · Birmingham Dogs Home'],['puppynutz','Launch countdown · Puppynutz'],['water-mill','Local heritage · Churchill Forge'],['auction','Recruitment campaign'],['squad-services','SM2E Squad 2026'],['ps5','Brand campaign'],['raw-content','Client content']];
+$('#workg').innerHTML=W.map(w=>`<figure class="rv"><img src="images/${w[0]}.jpg" alt="${w[1]}" loading="lazy"><figcaption>${w[1]}</figcaption></figure>`).join('');
+$$('#workg figure').forEach(f=>f.onclick=()=>{$('#lbi').src=f.querySelector('img').src;$('#lb').classList.add('on')});$('#lb').onclick=()=>$('#lb').classList.remove('on');
+
+/* reveal */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+$$('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
