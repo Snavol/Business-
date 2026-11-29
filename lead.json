@@ -1181,5 +1181,42 @@
     "demo_path": "sites/stone-arts-kenya/",
     "demo_url": "https://business-red-ten.vercel.app/stone-arts-kenya/",
     "status": "draft"
+  },
+  {
+    "slug": "ears-motorsport",
+    "business": "EARS Motorsport (Irl.) Ltd",
+    "trade": "Motorsport equipment store (race, rally, drift, kart)",
+    "town": "Mallow, Co. Cork / Kesh, Co. Fermanagh",
+    "region": "Ireland & Northern Ireland",
+    "country": "IE / UK",
+    "address": "Muddy Hill, Mallow, Co. Cork P51 FF95; Unit 2 Enterprise Centre, 46 Drumwhinny Road, Kesh, BT93 1TN",
+    "phone": "+353 (0)22 42050 / +44 (0)28 6868 7925",
+    "email": "info@ears.ie (sales@ears.ie on returns page)",
+    "instagram": "https://www.instagram.com/ears_motorsport_ireland",
+    "rating": null,
+    "review_count": null,
+    "hours": null,
+    "maps_link": null,
+    "plus_code": null,
+    "website_status": "has_website",
+    "website_status_note": "BigCommerce store ears.ie, works but: stale Brexit-era banner 'Business with our European customers continues as normal as we are based in Ireland'; typo 'CAN'T FIND WHAT YOUR LOOKING FOR?'; 30 of 47 homepage images lack alt text; footer phone '+353 2242050' malformed; ~6s load; Stilo Venti4 page lists 'Large (58)' in shell sizes vs 'Large 59cm' option; 'Current Stock:' blank; '(No reviews yet)'; shipping page says call for non-Irish deliveries while IG bio says international shipping.",
+    "services": [
+      "Racewear",
+      "Helmets & intercoms",
+      "Co-driver",
+      "Seats & harnesses",
+      "Steering wheels",
+      "Instruments (Brantz, Monit, Racetech)",
+      "Pirelli tyres",
+      "Wheels (Speedline, Braid)",
+      "Workshop equipment",
+      "Karting",
+      "Custom racesuits"
+    ],
+    "reviews": null,
+    "notes": "Est. 1988 (company reg. 1990). Hiring freelance graphic designer & website content creator, remote, BigCommerce/Shopify (posted 19 Nov 2026; send portfolio, availability & rates to info@ears.ie). Ltd company: B2B email fine.",
+    "demo_path": "sites/ears-motorsport/",
+    "demo_url": "https://business-red-ten.vercel.app/ears-motorsport/",
+    "status": "draft"
   }
 ]

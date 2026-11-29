@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EARS · The Motorsport Store · Race, Rally, Drift & Kart · Est. 1988</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="EARS Motorsport Ireland. Helmets, racewear, seats, harnesses, tyres and rally instruments for race, rally, drift and kart. Stores in Mallow, Co. Cork and Kesh, Co. Fermanagh. Selling from experience since 1988.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,700;0,800;1,700;1,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--k:#0b0b0d;--k2:#141417;--k3:#1c1c21;--red:#e3101f;--red2:#ff2a38;--white:#f4f4f2;--muted:#8d8d95;--line:#26262c}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--k);color:var(--white);font-family:Inter,system-ui,sans-serif;line-height:1.55;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(1240px,92vw);margin:0 auto}
+.bc{font-family:"Barlow Condensed",sans-serif;text-transform:uppercase}
+.kick{font-family:"JetBrains Mono",monospace;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--red2);display:inline-flex;align-items:center;gap:.7rem}
+.kick::before{content:"";width:22px;height:2px;background:var(--red)}
+h2{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-style:italic;text-transform:uppercase;font-size:clamp(2.6rem,6.4vw,5.4rem);line-height:.9;margin:.8rem 0 1rem;letter-spacing:-.01em}
+h2 span{color:var(--red2)}
+.lead{color:#b6b6bd;max-width:56ch;font-size:1.04rem}
+section{padding:120px 0;position:relative}
+.rv{opacity:0;transform:translateX(-30px);transition:opacity .8s,transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.btn{display:inline-flex;align-items:center;gap:.7rem;padding:1rem 1.6rem;font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:1.05rem;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border:2px solid var(--white);color:var(--white);background:none;cursor:pointer;transform:skewX(-12deg);transition:.25s}
+.btn>span{transform:skewX(12deg);display:inline-flex;gap:.6rem}
+.btn.fill{background:var(--red);border-color:var(--red)}
+.btn:hover{background:var(--white);color:var(--k);border-color:var(--white)}
+.chk{height:18px;background:conic-gradient(#fff 25%,#000 0 50%,#fff 0 75%,#000 0) 0 0/18px 18px;opacity:.9}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:16px 4vw;transition:.4s}
+nav.solid{background:rgba(11,11,13,.9);backdrop-filter:blur(12px);padding:10px 4vw;border-bottom:1px solid var(--line)}
+.logo{display:inline-flex;align-items:flex-end;background:#000;border:2px solid var(--red);border-radius:6px;padding:4px 10px 3px;text-decoration:none;line-height:.8}
+.logo b{font-family:Inter,sans-serif;font-weight:800;font-size:1.65rem;letter-spacing:-.06em}
+.logo i{font-style:normal;font-size:.6rem;font-weight:600;margin-left:1px;display:flex;flex-direction:column;align-items:flex-start;gap:2px}
+.logo i::after{content:"";width:7px;height:7px;background:var(--red)}
+nav ul{display:flex;gap:1.8rem;list-style:none;font-family:"Barlow Condensed",sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:1rem}
+nav ul a{text-decoration:none;opacity:.8}nav ul a:hover{opacity:1;color:var(--red2)}
+.cart{display:flex;align-items:center;gap:.5rem;font-family:"JetBrains Mono",monospace;font-size:.78rem}
+.cart b{background:var(--red);border-radius:50%;width:20px;height:20px;display:grid;place-items:center;font-size:.7rem;transition:transform .3s}
+.cart b.pop{transform:scale(1.5)}
+@media(max-width:980px){nav ul{display:none}}
+
+/* HERO */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;overflow:hidden;padding:110px 0 70px}
+.hero .bg{position:absolute;inset:-4%;background:url(images/i20-jump.jpg) center 40%/cover;filter:brightness(.55) saturate(.9) blur(1px);transform:scale(1.05)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(11,11,13,.96) 30%,rgba(11,11,13,.4) 70%,rgba(11,11,13,.85)),linear-gradient(transparent 70%,var(--k))}
+.lines{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden}
+.lines i{position:absolute;height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.5),transparent);width:30%;animation:zip linear infinite}
+@keyframes zip{from{transform:translateX(-120%)}to{transform:translateX(420%)}}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.25fr .9fr;gap:3rem;align-items:center}
+.hero h1{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-style:italic;text-transform:uppercase;font-size:clamp(3.6rem,9.6vw,8.6rem);line-height:.84;letter-spacing:-.015em}
+.hero h1 span{display:block;overflow:hidden}
+.hero h1 span b{display:inline-block;font-weight:800;transform:translateX(-110%);transition:transform .9s cubic-bezier(.2,.8,.2,1)}
+.hero.go h1 span b{transform:none}
+.hero h1 span:nth-child(2) b{transition-delay:.12s;color:var(--red2)}
+.hero h1 span:nth-child(3) b{transition-delay:.24s;-webkit-text-stroke:2px var(--white);color:transparent}
+.hero p{margin:1.6rem 0 2rem}
+.ctas{display:flex;gap:1rem;flex-wrap:wrap}
+.disc{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:2.4rem;font-family:"JetBrains Mono",monospace;font-size:.72rem;letter-spacing:.14em;color:#c9c9cf}
+.disc span::before{content:"▸ ";color:var(--red2)}
+/* TACHO */
+.tacho{position:relative;width:min(420px,80vw);aspect-ratio:1;margin:0 auto}
+.tacho svg{width:100%;height:100%;overflow:visible}
+.tacho .tick{stroke:#57575f;stroke-width:2}
+.tacho .tick.major{stroke:#cfcfd4;stroke-width:3}
+.tacho .tick.redz{stroke:var(--red)}
+.tacho .num{fill:#cfcfd4;font-family:"Barlow Condensed",sans-serif;font-weight:700;font-style:italic;font-size:22px;text-anchor:middle}
+.needle{transform-origin:210px 210px;transition:transform .12s linear}
+.shift{display:flex;gap:6px;justify-content:center;position:absolute;top:38%;left:0;right:0}
+.shift i{width:16px;height:16px;border-radius:50%;background:#1f1f24;box-shadow:inset 0 0 0 2px #2c2c33;transition:.08s}
+.shift i.g{background:#29e06b;box-shadow:0 0 12px #29e06b}
+.shift i.y{background:#ffc928;box-shadow:0 0 12px #ffc928}
+.shift i.r{background:var(--red2);box-shadow:0 0 14px var(--red2)}
+.shift.blink i{animation:bl .16s steps(1) infinite}
+@keyframes bl{50%{background:#1f1f24;box-shadow:none}}
+.readout{position:absolute;left:0;right:0;bottom:22%;text-align:center}
+.readout b{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-style:italic;font-size:4.6rem;line-height:1}
+.readout small{display:block;font-family:"JetBrains Mono",monospace;font-size:.65rem;letter-spacing:.24em;color:var(--muted)}
+.rev{position:absolute;bottom:-1.2rem;left:50%;transform:translateX(-50%);font-family:"JetBrains Mono",monospace;font-size:.68rem;letter-spacing:.2em;color:var(--muted);background:none;border:1px solid #33333a;padding:.5rem 1rem;cursor:pointer;color:#cfcfd4}
+.rev:hover{border-color:var(--red)}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.tacho{width:min(300px,76vw)}}
+
+/* BRANDS */
+.brands{background:var(--k2);border-block:1px solid var(--line);overflow:hidden;white-space:nowrap}
+.brands div{display:inline-flex;gap:3.6rem;padding:1.4rem 0;animation:mq 40s linear infinite;font-family:"Barlow Condensed",sans-serif;font-weight:800;font-style:italic;font-size:1.9rem;letter-spacing:.04em;color:#6d6d75;text-transform:uppercase}
+.brands div span:hover{color:var(--white)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* CATEGORIES */
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:3rem}
+.cat{position:relative;overflow:hidden;aspect-ratio:3/4;text-decoration:none;isolation:isolate;display:flex;flex-direction:column;justify-content:flex-end;padding:1.3rem;clip-path:polygon(0 0,100% 0,100% 92%,88% 100%,0 100%)}
+.cat img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1s,filter .5s;filter:grayscale(.5) brightness(.6)}
+.cat::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(transparent 40%,rgba(0,0,0,.9))}
+.cat:hover img{transform:scale(1.08);filter:none}
+.cat .n{position:absolute;top:1rem;left:1.2rem;font-family:"JetBrains Mono",monospace;font-size:.7rem;color:var(--red2)}
+.cat h3{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-style:italic;text-transform:uppercase;font-size:1.9rem;line-height:.95}
+.cat p{font-size:.82rem;color:#c8c8ce;margin-top:.3rem;max-height:0;overflow:hidden;transition:max-height .5s}
+.cat:hover p{max-height:80px}
+.cat .bar{height:3px;width:30px;background:var(--red);margin-bottom:.7rem;transition:width .4s}
+.cat:hover .bar{width:80px}
+@media(max-width:900px){.cats{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.cat h3{font-size:1.3rem}.cat{padding:.9rem}}
+
+/* KIT BUILDER */
+.kit{background:linear-gradient(var(--k),var(--k2))}
+.kitg{display:grid;grid-template-columns:1fr 1fr;gap:3rem;margin-top:3rem;align-items:start}
+.slots{display:grid;gap:.7rem}
+.slot{background:var(--k3);border:1px solid var(--line);padding:1.1rem 1.2rem;display:grid;grid-template-columns:1fr auto;gap:.3rem .8rem;align-items:center;transition:border-color .3s}
+.slot.on{border-color:var(--red)}
+.slot .t{font-family:"JetBrains Mono",monospace;font-size:.68rem;letter-spacing:.18em;color:var(--muted);text-transform:uppercase}
+.slot select{grid-column:1/2;background:transparent;border:0;color:var(--white);font:600 1rem Inter;padding:.2rem 0;outline:none;cursor:pointer;width:100%}
+.slot select option{background:var(--k3)}
+.slot .p{font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:1.5rem;grid-row:1/3;grid-column:2}
+.slot .h{grid-column:1/3;font-size:.72rem;color:#29e06b;font-family:"JetBrains Mono"}
+.tot{position:sticky;top:90px;background:#000;border:1px solid var(--line);padding:2rem;overflow:hidden}
+.tot::before{content:"";position:absolute;top:0;left:0;right:0;height:6px;background:conic-gradient(#fff 25%,#000 0 50%,#fff 0 75%,#000 0) 0 0/12px 12px}
+.tot .big{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-style:italic;font-size:clamp(3.2rem,6vw,5rem);line-height:1;margin:.6rem 0 .2rem}
+.tot .vat{font-family:"JetBrains Mono",monospace;font-size:.74rem;color:var(--muted)}
+.tgl{display:inline-flex;border:1px solid #3a3a42;margin:1rem 0}
+.tgl button{padding:.5rem .9rem;background:none;border:0;color:var(--muted);font:600 .78rem "JetBrains Mono",monospace;cursor:pointer;letter-spacing:.1em}
+.tgl button.on{background:var(--white);color:#000}
+.homol{list-style:none;margin:1.2rem 0;font-size:.88rem;color:#c8c8ce}
+.homol li{padding:.45rem 0;border-bottom:1px dashed #2c2c33;display:flex;justify-content:space-between;gap:1rem}
+.homol li b{font-family:"JetBrains Mono",monospace;font-size:.72rem;color:#29e06b;font-weight:500;white-space:nowrap}
+.fine{font-size:.74rem;color:#6f6f77;margin-top:1rem}
+@media(max-width:900px){.kitg{grid-template-columns:1fr}.tot{position:static}}
+
+/* SIZE FINDER */
+.sizer{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.head{position:relative;aspect-ratio:1;max-width:420px;margin:0 auto;width:100%}
+.head svg{width:100%;height:100%}
+.tape{stroke:var(--red2);stroke-width:4;fill:none;stroke-dasharray:8 6;animation:dash 1.5s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-28}}
+.cm{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-style:italic;font-size:5.4rem;line-height:1}
+.cm small{font-size:1.8rem;color:var(--muted)}
+input[type=range]{width:100%;accent-color:var(--red);margin:1rem 0}
+.sizes{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-top:1rem}
+.sizes div{text-align:center;padding:.6rem 0;border:1px solid var(--line);font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:1rem;transition:.25s;color:var(--muted)}
+.sizes div small{display:block;font-family:"JetBrains Mono",monospace;font-size:.6rem;font-weight:500}
+.sizes div.on{background:var(--red);border-color:var(--red);color:#fff;transform:translateY(-6px)}
+.res{margin-top:1.6rem;font-size:1rem;color:#c8c8ce;min-height:3em}
+.res b{color:var(--white)}
+@media(max-width:900px){.sizer{grid-template-columns:1fr}.head{max-width:260px}}
+
+/* SUITS */
+.suits{background:#f2f2ef;color:#111;overflow:hidden}
+.suits .lead{color:#55555c}
+.suits h2{color:#111}
+.track{display:flex;gap:1rem;margin-top:3rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 4vw 1.4rem;scrollbar-width:none;cursor:grab}
+.track::-webkit-scrollbar{display:none}
+.suit{flex:none;width:min(280px,70vw);scroll-snap-align:start;background:#fff;padding:12px;box-shadow:0 20px 40px -26px rgba(0,0,0,.5);transition:transform .4s}
+.suit:hover{transform:translateY(-8px) rotate(-1deg)}
+.suit img{width:100%;aspect-ratio:355/400;object-fit:cover;pointer-events:none}
+.suit span{display:block;font-family:"JetBrains Mono",monospace;font-size:.66rem;letter-spacing:.16em;color:#777;margin-top:.7rem}
+.suit b{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-style:italic;text-transform:uppercase;font-size:1.4rem}
+
+/* STAGES */
+.stg{display:grid;grid-template-columns:repeat(12,1fr);gap:10px;margin-top:3rem}
+.stg figure{position:relative;overflow:hidden;cursor:zoom-in;aspect-ratio:356/380}
+.stg figure:nth-child(1){grid-column:span 4}
+.stg figure:nth-child(2){grid-column:span 4}
+.stg figure:nth-child(3){grid-column:span 4}
+.stg figure:nth-child(4){grid-column:span 4}
+.stg figure:nth-child(5){grid-column:span 4}
+.stg figure:nth-child(6){grid-column:span 4}
+.stg img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s}
+.stg figure:hover img{transform:scale(1.06)}
+.stg figcaption{position:absolute;left:0;bottom:0;background:var(--red);font-family:"JetBrains Mono",monospace;font-size:.66rem;letter-spacing:.14em;padding:.4rem .7rem;text-transform:uppercase}
+@media(max-width:900px){.stg{grid-template-columns:1fr 1fr}.stg figure:nth-child(n){grid-column:span 1;grid-row:auto;min-height:200px}}
+
+/* STORES */
+.stores{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-top:3rem}
+.store{background:var(--k3);border:1px solid var(--line);overflow:hidden}
+.store .top{padding:2rem 2rem 1.5rem;position:relative}
+.store .flag{position:absolute;top:2rem;right:2rem;font-family:"JetBrains Mono",monospace;font-size:.68rem;color:var(--muted)}
+.store h3{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-style:italic;text-transform:uppercase;font-size:2.4rem;line-height:1}
+.store p{color:#b6b6bd;margin:.6rem 0 1.2rem;font-size:.95rem}
+.store .tel{font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:1.6rem;text-decoration:none;color:var(--red2)}
+.store iframe{width:100%;height:240px;border:0;display:block;filter:grayscale(1) invert(.92) contrast(.85)}
+.ship{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:1.2rem}
+.ship div{background:var(--k2);padding:1.6rem}
+.ship b{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-style:italic;font-size:2.2rem;line-height:1;display:block}
+.ship span{font-size:.85rem;color:var(--muted)}
+@media(max-width:900px){.stores,.ship{grid-template-columns:1fr}}
+
+/* LEGACY */
+.legacy{text-align:center;overflow:hidden}
+.yr{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-style:italic;font-size:clamp(7rem,26vw,22rem);line-height:.8;color:transparent;-webkit-text-stroke:2px #2c2c33;letter-spacing:-.02em}
+.legacy .lead{margin:1.4rem auto 0;text-align:center}
+
+footer{background:#000;padding:60px 0 110px;border-top:3px solid var(--red)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1.4rem;font-size:.85rem;color:var(--muted)}
+footer a{text-decoration:none}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.94);z-index:90;display:none;place-items:center;cursor:zoom-out}
+.lb.on{display:grid}.lb img{max-width:90vw;max-height:86vh}
+.mbar{display:none}
+@media(max-width:760px){section{padding:85px 0}.mbar{display:grid;grid-template-columns:1fr 1fr 1fr;position:fixed;bottom:0;left:0;right:0;z-index:60;background:#000;border-top:2px solid var(--red)}.mbar a{padding:1rem 0;text-align:center;text-decoration:none;font-family:"Barlow Condensed",sans-serif;font-weight:700;letter-spacing:.06em;text-transform:uppercase}.mbar a:last-child{background:var(--red)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.hero h1 span b{transform:none}}
+</style>
+</head>
+<body>
+<nav id="nav">
+ <a class="logo" href="#top" aria-label="EARS home"><b>ears</b><i>ie</i></a>
+ <ul><li><a href="#shop">Shop</a></li><li><a href="#kit">Build your kit</a></li><li><a href="#size">Helmet sizing</a></li><li><a href="#suits">Custom suits</a></li><li><a href="#stores">Stores</a></li></ul>
+ <span class="cart">KIT <b id="cc">0</b></span>
+</nav>
+
+<header class="hero" id="top">
+ <div class="bg"></div>
+ <div class="lines" id="lines"></div>
+ <div class="wrap">
+  <div>
+   <span class="kick">The Motorsport Store · Est. 1988</span>
+   <h1 style="margin-top:1.2rem"><span><b>Race.</b></span><span><b>Rally.</b></span><span><b>Drift &amp; kart.</b></span></h1>
+   <p class="lead">Helmets, racewear, seats, harnesses, tyres and rally instruments from the brands the stages trust. Selling from experience, from Cork and Fermanagh to wherever you compete.</p>
+   <div class="ctas"><a class="btn fill" href="#kit"><span>Build your FIA kit →</span></a><a class="btn" href="#shop"><span>Shop the store</span></a></div>
+   <div class="disc"><span>International shipping</span><span>Next working day, Ireland</span><span>2 stores</span></div>
+  </div>
+  <div class="tacho" id="tacho">
+   <svg viewBox="0 0 420 420" id="tsvg"><circle cx="210" cy="210" r="196" fill="#0e0e11" stroke="#24242a" stroke-width="3"/><circle cx="210" cy="210" r="182" fill="none" stroke="#18181c" stroke-width="20"/><g id="ticks"></g>
+    <g class="needle" id="needle"><path d="M206 214 L210 52 L214 214 Z" fill="#ff2a38"/><circle cx="210" cy="210" r="16" fill="#1d1d22" stroke="#3a3a42" stroke-width="2"/></g></svg>
+   <div class="shift" id="shift"></div>
+   <div class="readout"><b id="rpm">0</b><small>RPM × 1000</small></div>
+   <button class="rev" id="rev">▶ BLIP THE THROTTLE</button>
+  </div>
+ </div>
+</header>
+
+<div class="brands" aria-label="Brands we stock"><div id="brands"></div></div>
+
+<section id="shop">
+ <div class="wrap">
+  <span class="kick rv">Shop by discipline</span>
+  <h2 class="rv">Everything for <span>the stage.</span></h2>
+  <p class="lead rv">From the helmet on your head to the tyres on the road. Can't find it? Call us. We've probably got it in the back.</p>
+  <div class="cats" id="cats"></div>
+ </div>
+</section>
+
+<section class="kit" id="kit">
+ <div class="wrap">
+  <span class="kick rv">Kit builder</span>
+  <h2 class="rv">Build your <span>stage-ready kit.</span></h2>
+  <p class="lead rv">Pick your gear and watch the total. Every item is FIA homologated, with real prices from the EARS store.</p>
+  <div class="kitg">
+   <div class="slots" id="slots"></div>
+   <aside class="tot rv">
+    <span class="kick">Your kit</span>
+    <div class="big" id="total">€0</div>
+    <div class="vat" id="vatl">Excl. VAT</div>
+    <div class="tgl" id="tgl"><button class="on" data-v="0">Excl. VAT</button><button data-v="1">Incl. 23% VAT</button></div>
+    <ul class="homol" id="homol"></ul>
+    <a class="btn fill" id="send" href="#"><span>Email this kit to EARS →</span></a>
+    <p class="fine">Prices as listed on ears.ie, Nov 2026. Sizes and availability confirmed by the team before ordering.</p>
+   </aside>
+  </div>
+ </div>
+</section>
+
+<section id="size">
+ <div class="wrap sizer">
+  <div class="head rv"><svg viewBox="0 0 300 300"><defs><linearGradient id="hg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2c2c33"/><stop offset="1" stop-color="#111"/></linearGradient></defs>
+   <path d="M150 34c-62 0-104 44-104 110 0 30 8 56 22 74l10 40h150l6-30c18-20 26-48 22-84C250 80 210 34 150 34z" fill="url(#hg)" stroke="#3a3a42" stroke-width="2"/>
+   <path d="M60 150h170c8 0 14 6 14 14v24c0 8-6 14-14 14H80c-14 0-22-10-22-24z" fill="#0b0b0d" stroke="#3a3a42" stroke-width="2"/>
+   <path d="M66 158h150c6 0 10 4 10 10v14c0 6-4 10-10 10H82c-9 0-16-7-16-16z" fill="#e3101f" opacity=".85"/>
+   <ellipse class="tape" id="tape" cx="150" cy="118" rx="104" ry="22"/></svg></div>
+  <div>
+   <span class="kick rv">Helmet size finder</span>
+   <h2 class="rv">Measure once. <span>Fit right.</span></h2>
+   <p class="lead rv">Wrap a soft tape around your head, just above the eyebrows. Slide to your measurement for your Stilo size.</p>
+   <div class="cm rv"><span id="cmv">57</span><small> cm</small></div>
+   <input type="range" id="cmr" min="52" max="66" step="0.5" value="57" aria-label="Head circumference in cm">
+   <div class="sizes" id="sizes"></div>
+   <p class="res" id="res"></p>
+  </div>
+ </div>
+</section>
+
+<section class="suits" id="suits">
+ <div class="wrap">
+  <span class="kick rv">Custom racewear</span>
+  <h2 class="rv">Your colours. <span>Your name on it.</span></h2>
+  <p class="lead rv">Made-to-measure FIA racesuits in your team's livery, from first sketch to final fitting. A few recent ones from the workshop:</p>
+ </div>
+ <div class="track" id="tr"></div>
+</section>
+
+<section id="stages">
+ <div class="wrap">
+  <span class="kick rv">On the stages</span>
+  <h2 class="rv">Supplied by EARS. <span>Proven on gravel &amp; tar.</span></h2>
+  <p class="lead rv">Pirelli-shod crews, Brantz tripmeters, Stilo helmets. You'll find our customers across Irish rallying every weekend.</p>
+  <div class="stg">
+   <figure class="rv"><img src="images/yaris-moffett.jpg" alt="Toyota rally car on tarmac" loading="lazy"><figcaption>Rally · Tarmac</figcaption></figure>
+   <figure class="rv"><img src="images/dgm-c3.jpg" alt="Citroen C3 rally car" loading="lazy"><figcaption>R5 / Rally2</figcaption></figure>
+   <figure class="rv"><img src="images/fabia-crowd.jpg" alt="Skoda Fabia rally car passing spectators" loading="lazy"><figcaption>Stage day</figcaption></figure>
+   <figure class="rv"><img src="images/civic.jpg" alt="Honda Civic rally car" loading="lazy"><figcaption>Clubman</figcaption></figure>
+   <figure class="rv"><img src="images/sierra.jpg" alt="Ford Sierra historic rally car" loading="lazy"><figcaption>Historic</figcaption></figure>
+   <figure class="rv"><img src="images/escort-white.jpg" alt="Ford Escort at a car show" loading="lazy"><figcaption>Classic</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section id="stores" style="padding-top:40px">
+ <div class="wrap">
+  <span class="kick rv">Two stores. One island.</span>
+  <h2 class="rv">Call in. <span>Talk to people who compete.</span></h2>
+  <div class="stores">
+   <div class="store rv"><div class="top"><span class="flag">🇮🇪 HQ</span><h3>Mallow, Co. Cork</h3><p>EARS Motorsport Ireland Ltd<br>Muddy Hill, Mallow, Co. Cork, P51 FF95</p><a class="tel" href="tel:+3532242050">+353 (0)22 42050</a></div><iframe loading="lazy" title="Map of EARS Mallow" src="https://www.google.com/maps?q=EARS+Motorsport,+Muddy+Hill,+Mallow,+Cork+P51+FF95&output=embed"></iframe></div>
+   <div class="store rv"><div class="top"><span class="flag">🇬🇧 NI branch</span><h3>Kesh, Co. Fermanagh</h3><p>Unit 2 Enterprise Centre, 46 Drumwhinny Road<br>Kesh, Co. Fermanagh, BT93 1TN</p><a class="tel" href="tel:+442868687925">+44 (0)28 6868 7925</a></div><iframe loading="lazy" title="Map of EARS Kesh" src="https://www.google.com/maps?q=46+Drumwhinny+Road,+Kesh,+BT93+1TN&output=embed"></iframe></div>
+  </div>
+  <div class="ship rv"><div><b>€10</b><span>Courier per parcel, next working day in Ireland</span></div><div><b>2 days</b><span>Working-day delivery to the UK</span></div><div><b>🌍 Worldwide</b><span>International and large orders: call us for a quote</span></div></div>
+ </div>
+</section>
+
+<section class="legacy">
+ <div class="yr rv">1988</div>
+ <div class="wrap"><h2 class="rv">Selling from <span>experience.</span></h2><p class="lead rv">Nearly four decades of motorsport, from club rallies to the World Championship. Whatever you're building, there's a good chance we've kitted it out before.</p>
+ <div class="ctas rv" style="justify-content:center;margin-top:2rem"><a class="btn fill" href="mailto:info@ears.ie"><span>info@ears.ie</span></a><a class="btn" href="https://www.instagram.com/ears_motorsport_ireland" target="_blank" rel="noopener"><span>Instagram</span></a></div></div>
+</section>
+
+<div class="chk"></div>
+<footer><div class="wrap"><span>© EARS Motorsport (Irl.) Ltd · Est. 1988</span><span>Cork +353 (0)22 42050 · Fermanagh +44 (0)28 6868 7925</span><span>Demo concept by Codzo · photos from @ears_motorsport_ireland</span></div></footer>
+
+<div class="mbar"><a href="tel:+3532242050">Cork</a><a href="tel:+442868687925">Fermanagh</a><a href="#kit">Build kit</a></div>
+<div class="lb" id="lb"><img id="lbi" alt=""></div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+/* speed lines */
+$('#lines').innerHTML=Array.from({length:14},()=>`<i style="top:${Math.random()*100}%;animation-duration:${.6+Math.random()*1.4}s;animation-delay:${-Math.random()*2}s;opacity:${.15+Math.random()*.4}"></i>`).join('');
+setTimeout(()=>$('.hero').classList.add('go'),150);
+
+/* TACHO: 0-9 x1000, sweep 240deg from -120 */
+const tk=$('#ticks');let s='';
+for(let i=0;i<=90;i++){const v=i/10,a=(-120+v/9*240)*Math.PI/180,maj=i%10===0,R=176,r=maj?150:(i%5===0?160:166);
+ const x1=210+Math.sin(a)*R,y1=210-Math.cos(a)*R,x2=210+Math.sin(a)*r,y2=210-Math.cos(a)*r;
+ s+=`<line class="tick ${maj?'major':''} ${v>=7.5?'redz':''}" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}"/>`;
+ if(maj){s+=`<text class="num" x="${210+Math.sin(a)*126}" y="${210-Math.cos(a)*126+8}" ${v>=8?'style="fill:#ff2a38"':''}>${v}</text>`}}
+tk.innerHTML=s;
+$('#shift').innerHTML='<i></i>'.repeat(10);
+const lights=$$('#shift i');let rpm=0;
+function setR(v){rpm=v;$('#needle').style.transform=`rotate(${-120+v/9000*240}deg)`;$('#rpm').textContent=(v/1000).toFixed(1);
+ const on=Math.max(0,Math.min(10,Math.round((v-5000)/300)));lights.forEach((l,i)=>{l.className=i<on?(i<4?'g':i<7?'y':'r'):''});$('#shift').classList.toggle('blink',v>8100)}
+let anim;function blip(){cancelAnimationFrame(anim);const t0=performance.now();
+ (function f(t){const e=(t-t0)/1000;let v;if(e<.9)v=900+8000*Math.pow(e/.9,1.6);else if(e<1.25)v=8900+Math.sin(e*60)*120;else v=Math.max(900,8900-(e-1.25)*6500);setR(v);if(e<2.6)anim=requestAnimationFrame(f)})(t0)}
+$('#rev').onclick=blip;setR(900);
+const tio=new IntersectionObserver(es=>{if(es[0].isIntersecting){setTimeout(blip,600);tio.disconnect()}});tio.observe($('#tacho'));
+
+/* BRANDS */
+const B=['Stilo','OMP','Sparco','Recaro','Schroth','RRS','Pirelli','Brantz','Marina Racewear','Speedline Corse','Racetech','Monit','Turn One','Atech','CL Brakes','Apture'];
+$('#brands').innerHTML=[...B,...B].map(b=>`<span>${b}</span>`).join('');
+
+/* CATEGORIES */
+const C=[['Racewear','Suits, underwear, gloves, boots, bags and teamwear.','suit-grey'],['Helmets & intercoms','Race, rally, kart, crosskart and leisure helmets, FHR and intercoms.','suit-blue'],['Co-driver','Map lights, pacenote books, stopwatches and starter packages.','brantz-box'],['Seats & harnesses','Atech, OMP, Recaro, Sparco seats with Schroth, TRS and OMP harnesses.','suit-peugeot'],['Instruments','Brantz tripmeters, Monit rally computers, Racetech gauges, shift lights.','tyre-gauge'],['Tyres','Pirelli gravel and tarmac rally tyres, plus competition tyres.','speedline'],['Wheels & brakes','Speedline Corse, Braid wheels and CL Brakes.','braid-wheel'],['Workshop','Jacks, saddles and tools for the service park.','boxes']];
+$('#cats').innerHTML=C.map((c,i)=>`<a class="cat rv" href="#kit"><img src="images/${c[2]}.jpg" alt="" loading="lazy"><span class="n">0${i+1}</span><div class="bar"></div><h3>${c[0]}</h3><p>${c[1]}</p></a>`).join('');
+
+/* KIT */
+const K=[
+ ['Helmet',[['Stilo Venti4 WRC Carbon Rally Helmet',1435,'FIA 8859-2024 · Snell SA2020'],['Stilo Venti4 WRC Composite Rally Helmet',935,'FIA 8859'],['RRS Protect WRC Helmet',585.37,'FIA 8859-2015 · SA2020'],['Skip, I have one',0,'']]],
+ ['Underwear',[['Marina M-Cool Underwear Kit',241.46,'FIA 8856-2018'],['Skip',0,'']]],
+ ['Boots',[['RRS Prolight Leather Racing Boots',195,'FIA 8856-2018'],['Skip',0,'']]],
+ ['Kit bag',[['RRS ONE Co-Driver Bag',24.39,''],['Skip',0,'']]],
+ ['Wheels',[['Speedline Type 1970 Storica Classic Wheel',165,'Historic'],['Skip',0,'']]]];
+let vat=0;
+$('#slots').innerHTML=K.map((k,i)=>`<div class="slot rv" data-i="${i}"><span class="t">${k[0]}</span><select aria-label="${k[0]}">${k[1].map((o,j)=>`<option value="${j}">${o[0]}</option>`).join('')}</select><span class="p">€0</span><span class="h"></span></div>`).join('');
+const eur=v=>'€'+v.toLocaleString('en-IE',{minimumFractionDigits:v%1?2:0,maximumFractionDigits:2});
+function kit(){let t=0,n=0,lines=[],hl=[];$$('.slot').forEach(sl=>{const k=K[sl.dataset.i],o=k[1][sl.querySelector('select').value];const p=o[1]*(vat?1.23:1);
+ sl.querySelector('.p').textContent=o[1]?eur(Math.round(p*100)/100):'—';sl.querySelector('.h').textContent=o[2]?'✓ '+o[2]:'';sl.classList.toggle('on',!!o[1]);
+ if(o[1]){t+=p;n++;lines.push(`• ${o[0]}: ${eur(o[1])} ex VAT`);hl.push([o[0],o[2]||'—'])}});
+ $('#total').textContent=eur(Math.round(t*100)/100);$('#vatl').textContent=vat?'Incl. 23% Irish VAT':'Excl. VAT';
+ const cc=$('#cc');if(+cc.textContent!==n){cc.textContent=n;cc.classList.add('pop');setTimeout(()=>cc.classList.remove('pop'),250)}
+ $('#homol').innerHTML=hl.map(h=>`<li><span>${h[0]}</span><b>${h[1]}</b></li>`).join('')||'<li><span>Nothing selected yet</span></li>';
+ $('#send').href='mailto:info@ears.ie?subject='+encodeURIComponent('Kit enquiry')+'&body='+encodeURIComponent(`Hi EARS,\n\nI'd like to order / check availability on:\n${lines.join('\n')}\n\nHelmet size: ${$('#cmv').textContent}cm head\n\nThanks`)}
+$$('.slot select').forEach(s=>s.onchange=kit);
+$$('#tgl button').forEach(b=>b.onclick=()=>{$$('#tgl button').forEach(x=>x.classList.remove('on'));b.classList.add('on');vat=+b.dataset.v;kit()});
+
+/* SIZER (Stilo Venti4 sizes from ears.ie) */
+const SZ=[['XS',54],['S',55],['M',57],['L',59],['XL',61],['2XL',63],['3XL',64]];
+$('#sizes').innerHTML=SZ.map(s=>`<div>${s[0]}<small>${s[1]}</small></div>`).join('');
+function size(){const v=+$('#cmr').value;$('#cmv').textContent=v%1?v.toFixed(1):v;
+ let best=0;SZ.forEach((s,i)=>{if(Math.abs(s[1]-v)<Math.abs(SZ[best][1]-v))best=i});
+ $$('#sizes div').forEach((d,i)=>d.classList.toggle('on',i===best));$('#tape').setAttribute('rx',88+(v-52)*2.4);
+ const out=v<53.5||v>64.5;$('#res').innerHTML=out?'<b>Outside the standard range.</b> Call us and we\'ll find the right shell.':`You're closest to a <b>${SZ[best][0]} (${SZ[best][1]}cm)</b> in the Stilo Venti4.${Math.abs(SZ[best][1]-v)>=1?' Between sizes? Come in for a fitting, or call before you order.':''}`;kit()}
+$('#cmr').oninput=size;size();
+
+/* SUITS */
+const SU=[['suit-green','Kart / Drift','Green livery'],['suit-grey','Rally','Bribar livery'],['suit-blue','Race','Checkered livery'],['suit-ford','Rally','Ford livery'],['suit-peugeot','Historic','Esso / Peugeot replica']];
+$('#tr').innerHTML=SU.map(s=>`<div class="suit"><img src="images/${s[0]}.jpg" alt="${s[2]} racesuit" loading="lazy" draggable="false"><span>${s[1].toUpperCase()}</span><b>${s[2]}</b></div>`).join('');
+const tr=$('#tr');let sx,sl,dn=false;tr.onpointerdown=e=>{if(e.pointerType!=='mouse')return;dn=true;sx=e.clientX;sl=tr.scrollLeft};addEventListener('pointermove',e=>{if(dn)tr.scrollLeft=sl-(e.clientX-sx)});addEventListener('pointerup',()=>dn=false);
+
+/* LIGHTBOX */
+$$('.stg figure').forEach(f=>f.onclick=()=>{$('#lbi').src=f.querySelector('img').src;$('#lb').classList.add('on')});$('#lb').onclick=()=>$('#lb').classList.remove('on');
+
+/* NAV + REVEAL */
+addEventListener('scroll',()=>$('#nav').classList.toggle('solid',scrollY>60),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+$$('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
