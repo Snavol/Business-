@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Embroidered Apparel UK · Personalised Workwear & Apparel · Glasgow</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Embroidered Apparel UK. Personalised workwear and apparel, embroidery and printing specialists in Glasgow. In-house digitising, UK shipping, collections Mon–Thu 4–6pm.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display+SC:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--sand:#e8dcc6;--sand2:#efe5d3;--paper:#f6f0e4;--ink:#141210;--brown:#8a5a3b;--muted:#6f6455;--line:#d5c7ad}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:"DM Sans",system-ui,sans-serif;line-height:1.65;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.08;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(1180px,90vw);margin:0 auto}
+.sc{font-family:"Playfair Display SC",serif}
+.script{font-family:"Great Vibes",cursive}
+.kick{font-size:.72rem;font-weight:600;letter-spacing:.28em;text-transform:uppercase;color:var(--brown)}
+h2{font-family:"Playfair Display SC",serif;font-weight:400;font-size:clamp(2.3rem,5.2vw,4.2rem);line-height:1.02;margin:.6rem 0 1rem}
+h2 .script{font-size:1.15em;text-transform:none;color:var(--brown);display:inline-block;transform:translateY(.08em)}
+.lead{color:var(--muted);max-width:54ch;font-size:1.04rem}
+section{padding:120px 0;position:relative}
+.rv{opacity:0;transform:translateY(24px);transition:opacity 1s,transform 1s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:.95rem 1.6rem;border-radius:99px;font-weight:600;font-size:.92rem;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);background:none;cursor:pointer;transition:.3s;font-family:inherit}
+.btn.fill{background:var(--ink);color:var(--paper)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 24px -14px rgba(0,0,0,.5)}
+.stitch-line{border:0;border-top:2px dashed var(--line);margin:0}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:16px 5vw;transition:.4s}
+nav.solid{background:rgba(246,240,228,.92);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line)}
+.logo{text-decoration:none;line-height:.75;position:relative;display:inline-block;padding-top:.5rem}
+.logo .s{font-family:"Great Vibes";font-size:1.4rem;position:absolute;left:8px;top:-4px}
+.logo b{font-family:"Playfair Display SC";font-weight:400;font-size:1.6rem;letter-spacing:.01em}
+.logo small{font-size:.5rem;font-weight:600;letter-spacing:.1em;margin-left:2px}
+nav ul{display:flex;gap:2rem;list-style:none;font-size:.88rem;font-weight:500}
+nav ul a{text-decoration:none;opacity:.75}nav ul a:hover{opacity:1}
+nav .btn{padding:.6rem 1.1rem;font-size:.82rem}
+@media(max-width:900px){nav ul{display:none}}
+
+/* HERO */
+.hero{min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:110px 0 70px;background:radial-gradient(ellipse at 70% 40%,#f3e6cf,transparent 60%),var(--sand2)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center}
+.hero .mark{position:relative;width:min(560px,100%);margin-bottom:1.6rem}
+.hero .mark svg{width:100%;overflow:visible}
+.thread{fill:none;stroke:var(--ink);stroke-width:2.6;stroke-linecap:round;stroke-dasharray:6 4}
+.drawn{fill:none;stroke:var(--ink);stroke-width:2.6;stroke-linecap:round}
+.hero h1{font-family:"Playfair Display SC";font-weight:400;font-size:clamp(3.2rem,8vw,6.8rem);line-height:.9;letter-spacing:-.01em}
+.hero h1 small{font-size:.12em;font-family:"DM Sans";font-weight:600;letter-spacing:.1em;vertical-align:bottom}
+.hero .tag{font-size:1.15rem;max-width:42ch;color:var(--muted);margin:1.4rem 0 2rem}
+.ctas{display:flex;gap:.8rem;flex-wrap:wrap}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:2rem}
+.chips span{font-size:.8rem;font-weight:500;padding:.45rem .9rem;border:1px solid var(--line);border-radius:99px;background:rgba(255,255,255,.4)}
+.heroimg{position:relative;max-width:460px;margin-left:auto;width:100%}
+.heroimg .p{border-radius:200px 200px 10px 10px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 40px 70px -35px rgba(60,40,20,.55);border:8px solid #fff}
+.heroimg img{width:100%;height:100%;object-fit:cover}
+.hoop{position:absolute;left:-12%;bottom:6%;width:42%;aspect-ratio:1;border-radius:50%;background:#fff;box-shadow:0 0 0 10px #c79a6b,0 0 0 13px #a97d52,0 24px 40px -20px rgba(0,0,0,.5);overflow:hidden;animation:bob 5s ease-in-out infinite}
+.hoop img{width:100%;height:100%;object-fit:cover}
+@keyframes bob{50%{transform:translateY(-10px) rotate(-3deg)}}
+.badge{position:absolute;right:-4%;top:8%;background:var(--ink);color:var(--paper);border-radius:50%;width:110px;height:110px;display:grid;place-items:center;text-align:center;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;line-height:1.4;animation:spin 18s linear infinite}
+.badge b{font-family:"Playfair Display SC";font-size:1.4rem;letter-spacing:0;display:block}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.heroimg{max-width:320px;margin:0 auto}.hoop{left:-6%}}
+
+/* MARQUEE */
+.mq{background:var(--ink);color:var(--sand);overflow:hidden;white-space:nowrap}
+.mq div{display:inline-flex;gap:2.8rem;padding:1rem 0;animation:mq 34s linear infinite;font-family:"Playfair Display SC";font-size:1.25rem}
+.mq i{font-style:normal;color:#c79a6b}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* STUDIO */
+.studio{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;margin-top:2.6rem}
+.tool{background:#fff;border-radius:24px;padding:1.8rem;box-shadow:0 30px 60px -40px rgba(60,40,20,.5);border:1px solid var(--line)}
+.tool label{display:block;font-size:.7rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin:1.1rem 0 .5rem}
+.tool label:first-child{margin-top:0}
+.tool input[type=text]{width:100%;padding:.85rem 1rem;border-radius:12px;border:1.5px solid var(--line);font:inherit;font-size:1rem;background:var(--paper)}
+.sw{display:flex;gap:.45rem;flex-wrap:wrap}
+.sw button{width:34px;height:34px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px var(--line);cursor:pointer;background:var(--c);transition:.2s}
+.sw button.on{box-shadow:0 0 0 2px var(--ink);transform:scale(1.12)}
+.seg{display:flex;flex-wrap:wrap;gap:.4rem}
+.seg button{padding:.55rem .95rem;border-radius:99px;border:1.5px solid var(--line);background:none;font:500 .85rem "DM Sans";cursor:pointer;color:var(--ink)}
+.seg button.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.mock{position:relative;aspect-ratio:1;background:var(--sand);border-radius:24px;overflow:hidden;display:grid;place-items:center}
+.mock::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 22px,rgba(0,0,0,.025) 22px 23px)}
+.mock svg{width:80%;height:80%;margin-bottom:8%;position:relative;z-index:1;filter:drop-shadow(0 30px 30px rgba(0,0,0,.25))}
+.mock .note{position:absolute;bottom:1rem;left:1rem;right:1rem;z-index:2;font-size:.72rem;color:var(--muted);text-align:center}
+#emb{font-family:"Great Vibes",cursive;paint-order:stroke;stroke-linejoin:round}
+.out{margin-top:1.2rem;background:var(--paper);border-radius:12px;padding:.9rem 1rem;font-size:.85rem;white-space:pre-line;border-left:3px solid var(--brown)}
+@media(max-width:900px){.studio{grid-template-columns:1fr}}
+
+/* EMB vs PRINT */
+.vs{background:var(--sand)}
+.vsg{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;margin-top:2.6rem}
+.card{background:var(--paper);border-radius:22px;overflow:hidden;border:1px solid var(--line)}
+.card .im{aspect-ratio:16/11;overflow:hidden}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s}
+.card:hover img{transform:scale(1.05)}
+.card .t{padding:1.6rem}
+.card h3{font-family:"Playfair Display SC";font-weight:400;font-size:1.9rem}
+.card ul{list-style:none;margin-top:.8rem}
+.card li{padding:.45rem 0;border-top:1px dashed var(--line);font-size:.94rem}
+.card li::before{content:"✦ ";color:var(--brown)}
+@media(max-width:760px){.vsg{grid-template-columns:1fr}}
+
+/* WORK */
+.work{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:2.6rem}
+.work figure{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:4/5;cursor:zoom-in}
+.work img{width:100%;height:100%;object-fit:cover;transition:transform 1s}
+.work figure:hover img{transform:scale(1.06)}
+.work figcaption{position:absolute;left:.8rem;bottom:.8rem;background:rgba(246,240,228,.95);border-radius:99px;padding:.35rem .9rem;font-size:.76rem;font-weight:600}
+@media(max-width:760px){.work{grid-template-columns:1fr 1fr}}
+
+/* STEPS */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.6rem;counter-reset:s}
+.st{background:#fff;border:1px solid var(--line);border-radius:20px;padding:1.6rem;position:relative}
+.st::before{counter-increment:s;content:counter(s,decimal-leading-zero);font-family:"Playfair Display SC";font-size:2.4rem;color:var(--brown);line-height:1;display:block;margin-bottom:.8rem}
+.st h3{font-family:"Playfair Display";font-weight:600;font-size:1.2rem;margin-bottom:.3rem}
+.st p{font-size:.9rem;color:var(--muted)}
+.st:not(:last-child)::after{content:"";position:absolute;right:-1rem;top:50%;width:1rem;border-top:2px dashed var(--brown)}
+@media(max-width:900px){.steps{grid-template-columns:1fr 1fr}.st::after{display:none}}
+
+/* FAQ */
+.faq{background:var(--ink);color:var(--paper)}
+.faq .kick{color:#c79a6b}.faq h2 .script{color:#d8b48a}.faq .lead{color:#b9ad9a}
+.fg{display:grid;grid-template-columns:.8fr 1.2fr;gap:4rem;margin-top:1rem}
+details{border-bottom:1px dashed #4a4239;padding:1.3rem 0}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:1rem;font-family:"Playfair Display";font-size:1.25rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:"DM Sans";font-size:1.5rem;line-height:1;transition:transform .3s;color:#c79a6b}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:#cfc4b2;margin-top:.8rem;font-size:.96rem;max-width:60ch}
+@media(max-width:900px){.fg{grid-template-columns:1fr;gap:1rem}}
+
+/* VISIT */
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.hours{background:#fff;border-radius:22px;padding:2rem;border:1px solid var(--line)}
+.hours .row{display:flex;justify-content:space-between;padding:.7rem 0;border-bottom:1px dashed var(--line);font-size:.95rem}
+.hours .row.now{color:var(--brown);font-weight:600}
+.hours .row.now span:first-child::before{content:"● ";color:#3aa55d}
+.status{display:inline-flex;align-items:center;gap:.5rem;margin-top:1.2rem;font-size:.85rem;font-weight:600;padding:.5rem .9rem;border-radius:99px;background:var(--sand2)}
+.status i{width:9px;height:9px;border-radius:50%;background:#a99d8a}
+.status i.on{background:#3aa55d;box-shadow:0 0 0 4px rgba(58,165,93,.2)}
+.map{border-radius:22px;overflow:hidden;aspect-ratio:1.1;border:1px solid var(--line);filter:sepia(.3) saturate(.85)}
+.map iframe{width:100%;height:100%;border:0}
+@media(max-width:900px){.visit{grid-template-columns:1fr}}
+
+.cta{text-align:center;background:var(--sand2)}
+.cta .big{font-family:"Great Vibes";font-size:clamp(3rem,9vw,6.4rem);line-height:1;color:var(--brown)}
+footer{background:var(--ink);color:#a99d8a;padding:40px 5vw 110px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;font-size:.82rem}
+.lb{position:fixed;inset:0;background:rgba(20,18,16,.93);z-index:90;display:none;place-items:center;cursor:zoom-out}
+.lb.on{display:grid}.lb img{max-width:90vw;max-height:86vh;border-radius:12px}
+.mbar{display:none}
+@media(max-width:760px){section{padding:84px 0}.mbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;bottom:0;left:0;right:0;z-index:60;background:var(--paper);border-top:1px solid var(--line)}.mbar a{padding:1rem 0;text-align:center;font-weight:600;text-decoration:none}.mbar a:last-child{background:var(--ink);color:var(--paper)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<nav id="nav">
+ <a class="logo" href="#top" aria-label="Embroidered Apparel UK"><span class="s">Embroidered</span><b>APPAREL</b><small>UK</small></a>
+ <ul><li><a href="#studio">Design yours</a></li><li><a href="#services">Embroidery &amp; print</a></li><li><a href="#work">Our work</a></li><li><a href="#faq">FAQs</a></li><li><a href="#visit">Find us</a></li></ul>
+ <a class="btn fill" href="https://ig.me/m/embroideredappareluk" target="_blank" rel="noopener">Get a quote</a>
+</nav>
+
+<header class="hero" id="top">
+ <div class="wrap">
+  <div class="rv">
+   <span class="kick">Glasgow · Embroidery &amp; printing specialists</span>
+   <div class="mark" aria-hidden="true">
+    <svg viewBox="0 0 560 120"><path id="sp" class="thread" d="M20 90 C 40 30, 90 20, 70 70 S 40 110, 90 85 C 120 70, 130 40, 150 60 S 150 95, 175 80 C 200 65, 205 45, 225 62 S 225 95, 250 78 C 275 60, 285 40, 300 66 S 310 95, 335 75 C 360 55, 370 45, 385 65 S 395 95, 420 78 C 445 62, 455 50, 470 66 S 480 92, 540 70"/><path id="dp" class="drawn" d="M20 90 C 40 30, 90 20, 70 70 S 40 110, 90 85 C 120 70, 130 40, 150 60 S 150 95, 175 80 C 200 65, 205 45, 225 62 S 225 95, 250 78 C 275 60, 285 40, 300 66 S 310 95, 335 75 C 360 55, 370 45, 385 65 S 395 95, 420 78 C 445 62, 455 50, 470 66 S 480 92, 540 70"/><circle id="needle" r="4" fill="#8a5a3b"/></svg>
+   </div>
+   <h1>Personalised<br>workwear<small> &amp; APPAREL</small></h1>
+   <p class="tag">Your logo, stitched properly. Hoodies, tees, jackets and teamwear, embroidered or printed in our Glasgow studio and shipped across the UK.</p>
+   <div class="ctas"><a class="btn fill" href="#studio">Preview your logo →</a><a class="btn" href="https://ig.me/m/embroideredappareluk" target="_blank" rel="noopener">Message us</a></div>
+   <div class="chips"><span>🧵 In-house digitising</span><span>⏱ 7–10 working days</span><span>📦 UK shipping</span><span>📍 Glasgow collection</span></div>
+  </div>
+  <div class="heroimg rv">
+   <div class="p"><img src="images/mark1-rail.jpg" alt="Embroidered Apparel studio with branded hoodies and tees on a rail"></div>
+   <div class="hoop"><img src="images/stitch.jpg" alt="Embroidery machine stitching a script letter"></div>
+   <div class="badge"><div><b>EA</b>Made in<br>Glasgow</div></div>
+  </div>
+ </div>
+</header>
+
+<div class="mq"><div id="mq"></div></div>
+
+<section id="studio">
+ <div class="wrap">
+  <span class="kick rv">Design studio</span>
+  <h2 class="rv">See it <span class="script">stitched</span></h2>
+  <p class="lead rv">Type your business name, pick a garment and thread colour, and see a rough preview. When you're happy, send it to us and we'll come back with a proper quote.</p>
+  <div class="studio">
+   <div class="mock rv"><svg viewBox="0 0 400 420" id="garment"></svg><p class="note">Rough preview only. Your real logo is digitised and test-stitched before production.</p></div>
+   <div class="tool rv">
+    <label for="nm">Your name or business</label>
+    <input type="text" id="nm" value="Your Business" maxlength="22">
+    <label>Garment</label>
+    <div class="seg" id="gar"><button class="on" data-g="hoodie">Hoodie</button><button data-g="tee">T-shirt</button><button data-g="polo">Polo</button></div>
+    <label>Garment colour</label>
+    <div class="sw" id="gc"></div>
+    <label>Thread colour</label>
+    <div class="sw" id="tc"></div>
+    <label>Placement</label>
+    <div class="seg" id="pl"><button class="on" data-p="chest">Left chest</button><button data-p="centre">Centre front</button><button data-p="big">Big statement</button></div>
+    <label>How many?</label>
+    <div class="seg" id="qt"><button>1–5</button><button class="on">6–20</button><button>21–50</button><button>50+</button></div>
+    <div class="out" id="out"></div>
+    <div class="ctas" style="margin-top:1rem"><a class="btn fill" id="send" href="https://ig.me/m/embroideredappareluk" target="_blank" rel="noopener">Send on Instagram</a><button class="btn" id="copy">Copy my brief</button></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<hr class="stitch-line">
+
+<section class="vs" id="services">
+ <div class="wrap">
+  <span class="kick rv">What we do</span>
+  <h2 class="rv">Embroidery <span class="script">or</span> print?</h2>
+  <p class="lead rv">Where embroidery isn't the answer, garment printing is. We'll tell you honestly which suits your logo.</p>
+  <div class="vsg">
+   <div class="card rv"><div class="im"><img src="images/varsity-close.jpg" alt="Red and white embroidered Varsity hoodie" loading="lazy"></div><div class="t"><h3>Embroidery</h3><ul><li>Premium, raised finish that lasts</li><li>Perfect for workwear, uniforms and teamwear</li><li>Logos digitised in-house, never outsourced</li><li>Test-stitched before your order runs</li></ul></div></div>
+   <div class="card rv"><div class="im"><img src="images/mark1-back.jpg" alt="Mark 1 Recoveries print on a black hoodie" loading="lazy"></div><div class="t"><h3>Garment printing</h3><ul><li>Big back prints and detailed artwork</li><li>Handles fine lines, small text and fades</li><li>Great for events, merch and large designs</li><li>Mix with embroidery on the same order</li></ul></div></div>
+  </div>
+ </div>
+</section>
+
+<section id="work">
+ <div class="wrap">
+  <span class="kick rv">Recent work</span>
+  <h2 class="rv">Made for <span class="script">local brands</span></h2>
+  <p class="lead rv">Creating a recognisable brand is important to grow your business. Here's some of what's left our studio lately.</p>
+  <div class="work">
+   <figure class="rv"><img src="images/recovery-0141.jpg" alt="0141 Recovery embroidered hoodie and tees" loading="lazy"><figcaption>0141 Recovery &amp; Transportation</figcaption></figure>
+   <figure class="rv"><img src="images/tbb.jpg" alt="TBB Events Company embroidered garments" loading="lazy"><figcaption>TBB Events Company</figcaption></figure>
+   <figure class="rv"><img src="images/varsity-close.jpg" alt="Varsity competition hoodie" loading="lazy"><figcaption>Varsity competition wear</figcaption></figure>
+   <figure class="rv"><img src="images/mark1-back.jpg" alt="Mark 1 Recoveries printed hoodie" loading="lazy"><figcaption>Mark 1 Recoveries</figcaption></figure>
+   <figure class="rv"><img src="images/hoodie-script.jpg" alt="Embroidered Apparel own-brand hoodie" loading="lazy"><figcaption>Our own hoodie</figcaption></figure>
+   <figure class="rv"><img src="images/stitch.jpg" alt="Embroidery in progress" loading="lazy"><figcaption>On the machine</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section style="padding-top:20px">
+ <div class="wrap">
+  <span class="kick rv">How it works</span>
+  <h2 class="rv">From logo to <span class="script">ready to wear</span></h2>
+  <div class="steps">
+   <div class="st rv"><h3>Send your logo</h3><p>Tell us the garments, colours and quantities. Photos and sketches are fine.</p></div>
+   <div class="st rv"><h3>We digitise it</h3><p>Your design is converted to stitch format in-house, and tweaked if needed. You approve every change.</p></div>
+   <div class="st rv"><h3>Test stitch</h3><p>We run a test on our machines so there are no surprises in production.</p></div>
+   <div class="st rv"><h3>Collect or ship</h3><p>Usually ready in 7–10 working days. Collect in Glasgow or we'll post it UK-wide.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="faq" id="faq">
+ <div class="wrap fg">
+  <div><span class="kick rv">FAQs</span><h2 class="rv">Good <span class="script">questions</span></h2><p class="lead rv">The ones we get asked most. Anything else, just message us.</p></div>
+  <div class="rv">
+   <details open><summary>Do you supply the garments?</summary><p>We always recommend buying your garments from us. We have an extensive range of business garments and workwear in stock in a range of colours. You're welcome to supply your own, but this is at your own risk as we can't replace them.</p></details>
+   <details><summary>Why is there a digitising fee?</summary><p>Digitising converts your logo from an image into stitch format so the machine can sew it. It's time-consuming, and we're one of very few companies who do it in-house. The fee covers converting your design and running a test stitch to make sure there are no issues before production.</p></details>
+   <details><summary>How long is the turnaround?</summary><p>We aim to have your workwear with you within 7–10 working days. This is an estimate, and larger bulk orders may differ.</p></details>
+   <details><summary>Will my logo work with embroidery?</summary><p>Often it needs a few small edits. Shadows, small writing, fades and gradients don't work well in thread. Our graphic designers can adjust your logo, and you'll always see and approve the changes before production.</p></details>
+   <details><summary>Can I collect my order?</summary><p>Yes. Collections are Monday to Thursday, 4pm to 6pm, from our Glasgow studio. We also ship across the UK.</p></details>
+  </div>
+ </div>
+</section>
+
+<section id="visit">
+ <div class="wrap visit">
+  <div>
+   <span class="kick rv">Find us</span>
+   <h2 class="rv">Collect in <span class="script">Glasgow</span></h2>
+   <div class="hours rv" id="hours"></div>
+   <div class="status rv"><i id="dot"></i><span id="stxt">Checking…</span></div>
+  </div>
+  <div class="map rv"><iframe loading="lazy" title="Glasgow" src="https://www.google.com/maps?q=Glasgow,UK&z=11&output=embed"></iframe></div>
+ </div>
+</section>
+
+<section class="cta">
+ <div class="wrap">
+  <div class="big rv">Let's stitch your brand</div>
+  <p class="lead rv" style="margin:1rem auto 2rem;text-align:center">Send your logo and what you need. We'll reply with options and a quote.</p>
+  <div class="ctas rv" style="justify-content:center"><a class="btn fill" href="https://ig.me/m/embroideredappareluk" target="_blank" rel="noopener">Message on Instagram</a><a class="btn" href="https://www.instagram.com/embroideredappareluk" target="_blank" rel="noopener">See more work</a></div>
+ </div>
+</section>
+
+<footer><span>© Embroidered Apparel UK · Glasgow</span><span>Demo concept by Codzo · photos from @embroideredappareluk</span></footer>
+<div class="mbar"><a href="#studio">Preview logo</a><a href="https://ig.me/m/embroideredappareluk">Get a quote</a></div>
+<div class="lb" id="lb"><img id="lbi" alt=""></div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+/* stitching hero line */
+const dp=$('#dp'),nd=$('#needle'),L=dp.getTotalLength();dp.style.strokeDasharray=L;dp.style.strokeDashoffset=L;
+let t0=null;function draw(ts){if(!t0)t0=ts;const p=Math.min(1,(ts-t0)/3800);dp.style.strokeDashoffset=L*(1-p);const pt=dp.getPointAtLength(L*p);nd.setAttribute('cx',pt.x);nd.setAttribute('cy',pt.y);if(p<1)requestAnimationFrame(draw);else nd.style.opacity=0}
+requestAnimationFrame(draw);
+
+/* marquee */
+const M=['Hoodies','T-shirts','Polos','Jackets','Workwear','Teamwear','Competition wear','Embroidery','Garment printing','In-house digitising'];
+$('#mq').innerHTML=[...M,...M].map(m=>`<span>${m}</span><i>✦</i>`).join('');
+
+/* garment studio */
+const G={hoodie:'M120 60 Q200 95 280 60 L345 90 Q378 104 380 140 L392 300 L345 305 L338 190 L335 395 Q200 410 65 395 L62 190 L55 305 L8 300 L20 140 Q22 104 55 90 Z',
+ tee:'M130 50 Q200 85 270 50 L360 85 L392 165 L335 185 L322 150 L322 395 Q200 405 78 395 L78 150 L65 185 L8 165 L40 85 Z',
+ polo:'M138 50 L176 50 L200 110 L224 50 L262 50 L355 85 L390 165 L335 185 L322 150 L322 395 Q200 405 78 395 L78 150 L65 185 L10 165 L45 85 Z'};
+const GC=[['Black','#1b1a1c'],['Navy','#1e2a44'],['Charcoal','#45474c'],['Bottle','#20412f'],['Sand','#d8c8ab'],['White','#f4f2ee'],['Burgundy','#5d1f2a']];
+const TC=[['White','#ffffff'],['Gold','#d8b25a'],['Red','#d22b30'],['Yellow','#f2e33a'],['Pink','#f19ac0'],['Sky','#79c3ea'],['Black','#111111']];
+let st={g:'hoodie',gc:0,tc:0,p:'chest',q:'6–20'};
+$('#gc').innerHTML=GC.map((c,i)=>`<button style="--c:${c[1]}" data-i="${i}" title="${c[0]}" aria-label="${c[0]} garment" class="${i?'':'on'}"></button>`).join('');
+$('#tc').innerHTML=TC.map((c,i)=>`<button style="--c:${c[1]}" data-i="${i}" title="${c[0]}" aria-label="${c[0]} thread" class="${i?'':'on'}"></button>`).join('');
+function render(){const col=GC[st.gc][1],th=TC[st.tc][1];const light=['Sand','White'].includes(GC[st.gc][0]);
+ let thr=th;if(light&&TC[st.tc][0]==='White')thr='#111';
+ const txt=($('#nm').value||'Your Business').slice(0,22);
+ const pos={chest:{x:262,y:150,s:Math.max(13,26-txt.length*.6),a:'middle'},centre:{x:200,y:200,s:Math.max(22,46-txt.length*1.2),a:'middle'},big:{x:200,y:235,s:Math.max(28,72-txt.length*2.4),a:'middle'}}[st.p];
+ const hood=st.g==='hoodie'?`<path d="M140 62 Q200 20 260 62 Q240 110 200 112 Q160 110 140 62Z" fill="${col}" stroke="rgba(0,0,0,.25)" stroke-width="2"/><path d="M185 112 L183 170 M215 112 L217 170" stroke="rgba(255,255,255,.35)" stroke-width="3" stroke-linecap="round"/><path d="M120 300 Q200 318 280 300 L282 360 Q200 375 118 360Z" fill="rgba(0,0,0,.12)"/>`:'';
+ const polo=st.g==='polo'?`<path d="M190 60 L200 110 L210 60" fill="none" stroke="rgba(0,0,0,.3)" stroke-width="2"/><circle cx="200" cy="80" r="3" fill="rgba(0,0,0,.35)"/><circle cx="200" cy="96" r="3" fill="rgba(0,0,0,.35)"/>`:'';
+ $('#garment').innerHTML=`<defs><filter id="st"><feTurbulence baseFrequency="1.6" numOctaves="1" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.4"/></filter></defs><path d="${G[st.g]}" fill="${col}" stroke="rgba(0,0,0,.25)" stroke-width="2"/>${hood}${polo}<text id="emb" x="${pos.x}" y="${pos.y}" font-size="${pos.s}" text-anchor="${pos.a}" fill="${thr}" stroke="rgba(0,0,0,.25)" stroke-width=".6" filter="url(#st)">${txt.replace(/[<>&]/g,'')}</text>`;
+ const brief=`Hi Embroidered Apparel! 👋\nI'd like a quote for:\n• ${st.q} × ${GC[st.gc][0].toLowerCase()} ${st.g}${st.g==='tee'?'s':'s'}\n• ${TC[st.tc][0]} thread, ${({chest:'left chest',centre:'centre front',big:'big statement'})[st.p]}\n• Text/logo: "${txt}"\nI can send my logo file.`;
+ $('#out').textContent=brief;return brief}
+function seg(id,key,attr){$$('#'+id+' button').forEach(b=>b.onclick=()=>{$$('#'+id+' button').forEach(x=>x.classList.remove('on'));b.classList.add('on');st[key]=attr?b.dataset[attr]:b.textContent;render()})}
+seg('gar','g','g');seg('pl','p','p');seg('qt','q');
+['gc','tc'].forEach(id=>$$('#'+id+' button').forEach(b=>b.onclick=()=>{$$('#'+id+' button').forEach(x=>x.classList.remove('on'));b.classList.add('on');st[id]=+b.dataset.i;render()}));
+$('#nm').oninput=render;render();
+$('#copy').onclick=async()=>{try{await navigator.clipboard.writeText(render());$('#copy').textContent='Copied ✓'}catch(e){$('#copy').textContent='Select & copy above'}setTimeout(()=>$('#copy').textContent='Copy my brief',2200)};
+$('#send').onclick=()=>{try{navigator.clipboard.writeText(render())}catch(e){}};
+
+/* hours: collections Mon–Thu 4–6pm, London time */
+const D=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+function lon(){const f=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/London',weekday:'long',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());const g=t=>f.find(p=>p.type===t).value;return{d:D.indexOf(g('weekday')),m:(+g('hour')%24)*60+ +g('minute')}}
+function hrs(){const {d,m}=lon();const order=[1,2,3,4,5,6,0];
+ $('#hours').innerHTML='<div class="kick" style="margin-bottom:.6rem">Collection times</div>'+order.map(i=>`<div class="row ${i===d?'now':''}"><span>${D[i]}</span><span>${i>=1&&i<=4?'4pm – 6pm':'Closed for collections'}</span></div>`).join('');
+ const open=d>=1&&d<=4&&m>=960&&m<1080;$('#dot').className=open?'on':'';
+ let next='';if(!open){if(d>=1&&d<=4&&m<960)next='today at 4pm';else{const nd=d===4||d===5||d===6||d===0?1:d+1;next=(nd===d+1?'tomorrow':D[nd])+' at 4pm'}}
+ $('#stxt').textContent=open?'Collections open now · until 6pm':'Next collection window: '+next}
+hrs();setInterval(hrs,60000);
+
+/* lightbox */
+$$('.work figure').forEach(f=>f.onclick=()=>{$('#lbi').src=f.querySelector('img').src;$('#lb').classList.add('on')});$('#lb').onclick=()=>$('#lb').classList.remove('on');
+addEventListener('scroll',()=>$('#nav').classList.toggle('solid',scrollY>40),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+$$('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

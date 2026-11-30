@@ -1284,5 +1284,37 @@
     "demo_path": "sites/strategie-llc/",
     "demo_url": "https://business-red-ten.vercel.app/strategie-llc/",
     "status": "draft"
+  },
+  {
+    "slug": "embroidered-apparel-uk",
+    "business": "Embroidered Apparel UK",
+    "trade": "Personalised workwear: embroidery & garment printing",
+    "town": "Glasgow",
+    "region": "Scotland",
+    "country": "UK",
+    "address": null,
+    "phone": null,
+    "email": null,
+    "instagram": "https://www.instagram.com/embroideredappareluk",
+    "rating": null,
+    "review_count": null,
+    "hours": "Collections Mon–Thu 4–6pm",
+    "maps_link": null,
+    "plus_code": null,
+    "website_status": "none",
+    "website_status_note": "New business (first post 14 Oct 2026, 14 posts, verified IG). No website link in bio; FAQs, T&Cs and 'how to find us' live in highlights/pinned posts.",
+    "services": [
+      "Embroidery",
+      "Garment printing",
+      "In-house digitising",
+      "Workwear, hoodies, tees, teamwear",
+      "UK shipping",
+      "Glasgow collection"
+    ],
+    "reviews": null,
+    "notes": "Founder is the woman in the 14 Oct intro post (name unknown). Clients shown: 0141 Recovery, Mark 1 Recoveries, TBB Events, Volume Dance Academy (children's photo excluded). Turnaround 7–10 working days. Likely sole trader: DM first.",
+    "demo_path": "sites/embroidered-apparel-uk/",
+    "demo_url": "https://business-red-ten.vercel.app/embroidered-apparel-uk/",
+    "status": "draft"
   }
 ]
