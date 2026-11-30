@@ -1349,5 +1349,37 @@
     "demo_path": "sites/ajw-plastering/",
     "demo_url": "https://business-red-ten.vercel.app/ajw-plastering/",
     "status": "draft"
+  },
+  {
+    "slug": "goldcraft-jq",
+    "business": "Goldcraft Products / Goldcraft Jewellers",
+    "trade": "Independent family jeweller",
+    "town": "Jewellery Quarter, Birmingham",
+    "region": "West Midlands",
+    "country": "UK",
+    "address": null,
+    "phone": null,
+    "email": null,
+    "instagram": "https://www.instagram.com/goldcraft_birmingham",
+    "rating": null,
+    "review_count": null,
+    "hours": null,
+    "maps_link": null,
+    "plus_code": null,
+    "website_status": "facebook_only",
+    "website_status_note": "Bio links only to facebook.com/goldcraftjq; no website found in search, while JQ competitors (Diamond Heaven, Queensmith, Diamond Quarter) rank with full sites.",
+    "services": [
+      "Engagement rings",
+      "9ct & 18ct jewellery",
+      "Diamonds (incl. coloured)",
+      "Birthstone pendants",
+      "Claddagh rings",
+      "Diamond initial pendants (Christmas)"
+    ],
+    "reviews": null,
+    "notes": "Est. 1975, 651 followers. Address/phone in IG contact info, not captured. Featured marquise 2ct D/VS1 platinum from their post. Christmas angle: diamond initial pendants highlight.",
+    "demo_path": "sites/goldcraft-jq/",
+    "demo_url": "https://business-red-ten.vercel.app/goldcraft-jq/",
+    "status": "draft"
   }
 ]

@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Goldcraft · Independent Family Jewellers · Jewellery Quarter, Est. 1975</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Goldcraft, independent family jewellers in Birmingham's Jewellery Quarter since 1975. Engagement rings, diamonds, 9ct and 18ct gold jewellery.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ivory:#faf6ef;--cream:#f2ebdf;--gold:#b8924a;--gold2:#d8b76f;--gold3:#8c6a2c;--ink:#1d1a16;--char:#16140f;--muted:#7d7466;--line:#e5dac6;--teal:#6cc6cf}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ivory);color:var(--ink);font-family:Montserrat,system-ui,sans-serif;font-weight:300;line-height:1.75;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(1200px,90vw);margin:0 auto}
+.lab{font-size:.66rem;font-weight:500;letter-spacing:.38em;text-transform:uppercase;color:var(--gold)}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:300;line-height:1.02}
+h2{font-size:clamp(2.6rem,5.6vw,4.8rem);margin:.8rem 0 1.2rem}
+h2 em{font-style:italic;color:var(--gold3)}
+.lead{color:var(--muted);max-width:52ch;font-size:1rem}
+.goldtxt{background:linear-gradient(100deg,#8c6a2c 0%,#d8b76f 25%,#f3e2b3 40%,#b8924a 55%,#8c6a2c 75%,#d8b76f 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 7s linear infinite}
+@keyframes shine{to{background-position:-250% 0}}
+section{padding:140px 0;position:relative}
+.rv{opacity:0;transform:translateY(26px);transition:opacity 1.2s,transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.btn{display:inline-flex;align-items:center;gap:.8rem;padding:1rem 1.9rem;font-size:.7rem;font-weight:500;letter-spacing:.26em;text-transform:uppercase;text-decoration:none;border:1px solid var(--gold);color:var(--gold3);background:none;cursor:pointer;transition:.4s;font-family:inherit}
+.btn.fill{background:linear-gradient(135deg,#8c6a2c,#c9a55e 50%,#8c6a2c);background-size:200% 100%;color:#fff;border-color:transparent}
+.btn.fill:hover{background-position:100% 0}
+.btn:hover{transform:translateY(-2px)}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:22px 5vw;transition:.5s;color:#fff}
+nav.solid{background:rgba(250,246,239,.94);backdrop-filter:blur(12px);color:var(--ink);padding:12px 5vw;box-shadow:0 1px 0 var(--line)}
+.logo{text-decoration:none;line-height:1;text-align:center}
+.logo b{display:block;font-family:Montserrat;font-weight:300;letter-spacing:.32em;font-size:1.15rem}
+.logo i{display:block;height:1px;background:var(--teal);margin:.35rem 0 .3rem}
+.logo small{font-size:.46rem;letter-spacing:.3em;font-weight:500}
+.logo small span{color:var(--teal)}
+nav ul{display:flex;gap:2.2rem;list-style:none;font-size:.66rem;font-weight:500;letter-spacing:.26em;text-transform:uppercase}
+nav ul a{text-decoration:none;opacity:.85}nav ul a:hover{color:var(--gold2)}
+@media(max-width:980px){nav ul{display:none}}
+nav .btn{color:inherit;border-color:currentColor;padding:.65rem 1.1rem}
+@media(max-width:560px){nav .btn{display:none}}
+
+/* HERO */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;overflow:hidden;background:var(--char)}
+.hero .bg{position:absolute;inset:-3%;background:url(images/marquise.jpg) center 55%/cover;filter:brightness(.42) saturate(.9);transform:scale(1.08);animation:drift 22s ease-in-out infinite alternate}
+@keyframes drift{to{transform:scale(1.16) translate(-1.5%,-1%)}}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 25%,rgba(22,20,15,.75) 80%)}
+.sparks{position:absolute;inset:0;z-index:1;pointer-events:none}
+.sparks i{position:absolute;width:var(--s);height:var(--s);background:radial-gradient(circle,#fff 0,#f6e3b0 30%,transparent 70%);border-radius:50%;animation:tw var(--d) ease-in-out infinite;animation-delay:var(--l);opacity:0}
+.sparks i::before,.sparks i::after{content:"";position:absolute;left:50%;top:50%;background:linear-gradient(90deg,transparent,#fff,transparent);width:calc(var(--s)*4);height:1px;transform:translate(-50%,-50%)}
+.sparks i::after{transform:translate(-50%,-50%) rotate(90deg)}
+@keyframes tw{0%,100%{opacity:0;transform:scale(.4)}50%{opacity:1;transform:scale(1)}}
+.hero .in{position:relative;z-index:2;padding:0 5vw}
+.hero .est{font-size:.7rem;letter-spacing:.5em;text-transform:uppercase;color:#e9d9b4}
+.hero h1{font-size:clamp(3.6rem,10vw,9rem);margin:1.2rem 0 1rem;letter-spacing:-.01em}
+.hero h1 em{font-style:italic}
+.hero p{max-width:44ch;margin:0 auto 2.4rem;color:#e7e0d2}
+.hero .btn{color:#fff;border-color:rgba(255,255,255,.6)}
+.ctas{display:flex;gap:.8rem;flex-wrap:wrap;justify-content:center}
+.scroll{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);z-index:2;width:1px;height:60px;background:linear-gradient(transparent,var(--gold2));animation:sc 2.4s ease-in-out infinite}
+@keyframes sc{0%{transform:translateX(-50%) scaleY(0);transform-origin:top}50%{transform:translateX(-50%) scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:translateX(-50%) scaleY(0);transform-origin:bottom}}
+
+/* PILLARS */
+.pillars{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line)}
+.pillars div{padding:2.6rem 1.8rem;border-right:1px solid var(--line);text-align:center}
+.pillars div:last-child{border-right:0}
+.pillars b{display:block;font-family:"Cormorant Garamond";font-weight:400;font-size:2.6rem;line-height:1;color:var(--gold3)}
+.pillars span{font-size:.6rem;letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
+@media(max-width:760px){.pillars b{font-size:1.7rem}.pillars span{letter-spacing:.18em}.pillars div{padding:1.6rem .8rem}.arch .ring{display:none}.pillars{grid-template-columns:1fr 1fr}.pillars div:nth-child(2){border-right:0}.pillars div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+
+/* STORY */
+.story{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+.arch{position:relative;max-width:450px;margin:0 auto;width:100%}
+.arch .f{border-radius:240px 240px 0 0;overflow:hidden;aspect-ratio:3/4;box-shadow:0 40px 80px -40px rgba(60,40,10,.5)}
+.arch img{width:100%;height:100%;object-fit:cover}
+.arch .ring{position:absolute;inset:-14px -14px auto -14px;aspect-ratio:3/4;border:1px solid var(--gold2);border-radius:250px 250px 0 0;pointer-events:none;height:calc(100% + 14px)}
+.arch .seal{position:absolute;right:-6%;bottom:8%;width:120px;height:120px;border-radius:50%;background:var(--char);color:var(--gold2);display:grid;place-items:center;text-align:center;font-size:.55rem;letter-spacing:.24em;line-height:1.6;box-shadow:0 20px 40px -20px rgba(0,0,0,.6)}
+.arch .seal b{font-family:"Cormorant Garamond";font-size:2.1rem;letter-spacing:0;display:block;font-weight:400}
+@media(max-width:900px){.story{grid-template-columns:minmax(0,1fr)}.arch .seal{right:0}}
+
+/* COLLECTIONS */
+.cols{background:var(--cream)}
+.tabs{display:flex;gap:.4rem;flex-wrap:wrap;margin:2rem 0 2.4rem}
+.tabs button{padding:.7rem 1.3rem;border:1px solid var(--line);background:var(--ivory);font:500 .66rem Montserrat;letter-spacing:.24em;text-transform:uppercase;cursor:pointer;transition:.3s;color:var(--ink)}
+.tabs button.on{background:var(--ink);color:var(--gold2);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.card{background:var(--ivory);cursor:zoom-in;transition:transform .5s,box-shadow .5s;animation:pop .6s both}
+@keyframes pop{from{opacity:0;transform:translateY(16px)}}
+.card:hover{transform:translateY(-6px);box-shadow:0 30px 50px -30px rgba(60,40,10,.45)}
+.card .im{aspect-ratio:4/5;overflow:hidden}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.card:hover img{transform:scale(1.07)}
+.card .t{padding:1.1rem 1.2rem 1.3rem;border-top:1px solid var(--line)}
+.card small{font-size:.56rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+.card h3{font-size:1.45rem;margin-top:.2rem}
+.card p{font-size:.8rem;color:var(--muted)}
+@media(max-width:900px){.grid{grid-template-columns:1fr 1fr}}
+
+/* FEATURE */
+.feat{background:var(--char);color:#efe7d8;overflow:hidden}
+.feat .lab{color:var(--gold2)}
+.feat h2 em{color:var(--gold2)}
+.fg{display:grid;grid-template-columns:1.1fr .9fr;gap:4rem;align-items:center}
+.feat .ph{aspect-ratio:4/5;overflow:hidden;position:relative}
+.feat .ph img{width:100%;height:100%;object-fit:cover}
+.specs{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:#3a342a;border:1px solid #3a342a;margin:2rem 0 2.4rem}
+.specs div{background:var(--char);padding:1.4rem}
+.specs b{display:block;font-family:"Cormorant Garamond";font-size:2.2rem;font-weight:400;line-height:1;color:var(--gold2)}
+.specs span{font-size:.58rem;letter-spacing:.28em;text-transform:uppercase;color:#a39883}
+.feat .btn{color:var(--gold2);border-color:var(--gold2)}
+@media(max-width:900px){.fg{grid-template-columns:minmax(0,1fr)}}
+
+/* BIRTHSTONES */
+.bs{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.months{display:grid;grid-template-columns:repeat(6,1fr);gap:.4rem;margin:1.8rem 0}
+.months button{padding:.75rem 0;border:1px solid var(--line);background:none;font:500 .64rem Montserrat;letter-spacing:.18em;cursor:pointer;transition:.3s;color:var(--ink)}
+.months button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.stage{position:relative;aspect-ratio:1;max-width:440px;margin:0 auto;width:100%;background:radial-gradient(circle at 50% 40%,#fff,#efe7d9 70%);border-radius:50%;display:grid;place-items:center;overflow:hidden}
+.stage svg{width:72%;height:72%;overflow:visible}
+.gem{transition:fill .8s}
+.stage .glow{position:absolute;width:40%;height:40%;border-radius:50%;filter:blur(40px);opacity:.55;transition:background .8s;top:44%;left:30%}
+.bsname{font-family:"Cormorant Garamond";font-size:3rem;font-weight:300;line-height:1}
+.bsname em{color:var(--gold3)}
+.bsmean{color:var(--muted);margin-top:.6rem;min-height:3.4em}
+@media(max-width:900px){.bs{grid-template-columns:minmax(0,1fr)}}
+
+/* CLADDAGH */
+.cl{background:var(--cream)}
+.clg{display:grid;grid-template-columns:.9fr 1.1fr;gap:4rem;align-items:center}
+.clg .ph{aspect-ratio:4/5;overflow:hidden}
+.clg .ph img{width:100%;height:100%;object-fit:cover}
+.ways{display:grid;gap:.6rem;margin-top:1.6rem}
+.way{display:grid;grid-template-columns:60px 1fr;gap:1rem;align-items:center;padding:1rem 1.2rem;background:var(--ivory);border:1px solid var(--line);cursor:pointer;transition:.3s}
+.way:hover,.way.on{border-color:var(--gold);box-shadow:0 14px 30px -24px rgba(60,40,10,.6)}
+.way svg{width:54px;height:54px}
+.way b{font-family:"Cormorant Garamond";font-size:1.35rem;font-weight:500;display:block;line-height:1.1}
+.way span{font-size:.82rem;color:var(--muted)}
+.trio{display:flex;gap:2rem;margin-top:2rem;font-family:"Cormorant Garamond";font-style:italic;font-size:1.3rem;color:var(--gold3)}
+@media(max-width:900px){.clg{grid-template-columns:minmax(0,1fr)}}
+
+/* GALLERY STRIP */
+.strip{display:flex;gap:12px;overflow:hidden}
+.strip .tr{display:flex;gap:12px;animation:mq 60s linear infinite;width:max-content}
+.strip img{height:340px;aspect-ratio:3/4;object-fit:cover}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* VISIT */
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.info .row{display:flex;gap:1.4rem;padding:1rem 0;border-bottom:1px solid var(--line);font-size:.92rem}
+.info .row b{font-size:.6rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);min-width:90px;font-weight:500;padding-top:.25rem}
+.map{aspect-ratio:1;border:1px solid var(--line);overflow:hidden;filter:sepia(.35) saturate(.8)}
+.map iframe{width:100%;height:100%;border:0}
+@media(max-width:900px){.visit{grid-template-columns:minmax(0,1fr)}}
+
+/* APPOINTMENT */
+.appt{background:var(--char);color:#efe7d8;text-align:center}
+.appt h2 em{color:var(--gold2)}
+.appt .lab{color:var(--gold2)}
+.form{max-width:720px;margin:2.6rem auto 0;text-align:left;border:1px solid #3a342a;padding:2.2rem;background:linear-gradient(180deg,#1f1c16,#16140f)}
+.form label{display:block;font-size:.58rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold2);margin:1.2rem 0 .55rem}
+.form label:first-child{margin-top:0}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chips button{padding:.6rem 1rem;border:1px solid #4a4235;background:none;color:#e5dccb;font:400 .82rem Montserrat;cursor:pointer;transition:.25s}
+.chips button.on{background:var(--gold);border-color:var(--gold);color:#16140f;font-weight:500}
+.form input{width:100%;padding:.85rem 1rem;background:#0f0e0b;border:1px solid #4a4235;color:#fff;font:inherit}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}.two>*{min-width:0}
+.out{margin-top:1.3rem;padding:1rem 1.1rem;border-left:2px solid var(--gold2);background:#0f0e0b;font-size:.85rem;white-space:pre-line;color:#d9cfbc}
+.appt .btn{color:var(--gold2);border-color:var(--gold2)}
+footer{background:#0f0e0b;color:#8a8070;padding:60px 5vw 110px;text-align:center}
+footer .logo{color:#efe7d8;display:inline-block;margin-bottom:1.4rem}
+footer p{font-size:.72rem;letter-spacing:.14em}
+.lb{position:fixed;inset:0;background:rgba(15,14,11,.95);z-index:90;display:none;place-items:center;cursor:zoom-out}
+.lb.on{display:grid}.lb img{max-width:88vw;max-height:86vh}
+.mbar{display:none}
+@media(max-width:760px){section{padding:90px 0}.mbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;bottom:0;left:0;right:0;z-index:60;background:var(--ivory);border-top:1px solid var(--line)}.mbar a{padding:1rem 0;text-align:center;font-size:.66rem;font-weight:500;letter-spacing:.24em;text-transform:uppercase;text-decoration:none}.mbar a:last-child{background:var(--char);color:var(--gold2)}.strip img{height:240px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<nav id="nav">
+ <a class="logo" href="#top" aria-label="Goldcraft home"><b>GOLDCRAFT</b><i></i><small>JEWELLERY QUARTER <span>EST 1975</span></small></a>
+ <ul><li><a href="#story">Our story</a></li><li><a href="#collections">Collections</a></li><li><a href="#birthstones">Birthstones</a></li><li><a href="#claddagh">Claddagh</a></li><li><a href="#visit">Visit</a></li></ul>
+ <a class="btn" href="#appointment">Book a visit</a>
+</nav>
+
+<header class="hero" id="top">
+ <div class="bg"></div>
+ <div class="sparks" id="sparks"></div>
+ <div class="in">
+  <span class="est rv">Independent family jewellers · Est. 1975</span>
+  <h1 class="rv"><span class="goldtxt">Goldcraft</span></h1>
+  <p class="rv">Engagement rings, diamonds and 9ct &amp; 18ct gold jewellery, chosen with care in the heart of Birmingham's Jewellery Quarter.</p>
+  <div class="ctas rv"><a class="btn fill" href="#collections">Explore the collection</a><a class="btn" href="#appointment">Book a visit</a></div>
+ </div>
+ <span class="scroll"></span>
+</header>
+
+<div class="pillars">
+ <div class="rv"><b>1975</b><span>Family-run since</span></div>
+ <div class="rv"><b>9ct &amp; 18ct</b><span>Gold jewellery</span></div>
+ <div class="rv"><b>Platinum</b><span>Engagement settings</span></div>
+ <div class="rv"><b>JQ</b><span>Birmingham</span></div>
+</div>
+
+<section id="story">
+ <div class="wrap story">
+  <div class="arch rv"><div class="ring"></div><div class="f"><img src="images/eternity-box.jpg" alt="Diamond eternity band in a navy ring box"></div><div class="seal"><div><b>Since</b>1975</div></div></div>
+  <div>
+   <span class="lab rv">Our story</span>
+   <h2 class="rv">A family name in the <em>Jewellery Quarter.</em></h2>
+   <p class="lead rv">Goldcraft is an independent, family-run jeweller in Birmingham's Jewellery Quarter, the historic heart of British jewellery making. Since 1975 we've helped couples find the ring, and families find the gift that gets passed down.</p>
+   <p class="lead rv" style="margin-top:1rem">Come in, take your time, and try things on. No pressure, just honest advice from people who love what they do.</p>
+   <div class="ctas rv" style="justify-content:flex-start;margin-top:2rem"><a class="btn" href="#visit">Find us</a></div>
+  </div>
+ </div>
+</section>
+
+<section class="cols" id="collections">
+ <div class="wrap">
+  <span class="lab rv">The collection</span>
+  <h2 class="rv">Something to <em>treasure.</em></h2>
+  <div class="tabs rv" id="tabs"><button class="on" data-f="all">All</button><button data-f="eng">Engagement</button><button data-f="dia">Diamonds</button><button data-f="gold">Gold</button><button data-f="gem">Gemstones</button></div>
+  <div class="grid" id="grid"></div>
+ </div>
+</section>
+
+<section class="feat">
+ <div class="wrap fg">
+  <div class="ph rv"><img src="images/marquise.jpg" alt="Marquise diamond engagement ring in platinum" loading="lazy"></div>
+  <div>
+   <span class="lab rv">Featured piece</span>
+   <h2 class="rv">A marquise that <em>speaks for itself.</em></h2>
+   <p class="lead rv" style="color:#bdb3a1">Elongated, elegant and set to catch the light from every angle, finished with a diamond-set band.</p>
+   <div class="specs rv"><div><b>2ct</b><span>Marquise diamond</span></div><div><b>D</b><span>Colour</span></div><div><b>VS1</b><span>Clarity</span></div><div><b>Pt</b><span>Platinum setting</span></div></div>
+   <a class="btn rv" href="https://ig.me/m/goldcraft_birmingham" target="_blank" rel="noopener">Enquire about this ring →</a>
+  </div>
+ </div>
+</section>
+
+<section id="birthstones">
+ <div class="wrap bs">
+  <div class="stage rv"><div class="glow" id="glow"></div>
+   <svg viewBox="0 0 200 240" aria-hidden="true">
+    <path d="M10 0 Q100 150 190 0" fill="none" stroke="url(#ch)" stroke-width="1.6" stroke-dasharray="2 2"/>
+    <defs><linearGradient id="ch" x1="0" x2="1"><stop offset="0" stop-color="#b8924a"/><stop offset=".5" stop-color="#f1dfae"/><stop offset="1" stop-color="#b8924a"/></linearGradient><radialGradient id="gm" cx=".35" cy=".3"><stop offset="0" stop-color="#fff" stop-opacity=".85"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+    <rect x="96" y="66" width="8" height="12" rx="2" fill="url(#ch)"/>
+    <circle cx="100" cy="112" r="34" fill="url(#ch)"/>
+    <circle class="gem" id="gem" cx="100" cy="112" r="27" fill="#7a3ea8"/>
+    <circle cx="100" cy="112" r="27" fill="url(#gm)"/>
+    <path d="M86 102 L100 92 L114 102 L110 122 L90 122Z" fill="rgba(255,255,255,.12)"/>
+   </svg>
+  </div>
+  <div>
+   <span class="lab rv">Birthstone pendants</span>
+   <h2 class="rv">A thoughtful gift, <em>by the month.</em></h2>
+   <p class="lead rv">Our gold birthstone pendants make a meaningful present. Pick a month to see its stone.</p>
+   <div class="months rv" id="months"></div>
+   <div class="rv"><div class="bsname" id="bsn"></div><p class="bsmean" id="bsm"></p></div>
+   <a class="btn fill rv" id="bsbtn" target="_blank" rel="noopener" style="margin-top:1.2rem">Ask about this pendant</a>
+  </div>
+ </div>
+</section>
+
+<section class="cl" id="claddagh">
+ <div class="wrap clg">
+  <div class="ph rv"><img src="images/claddagh.jpg" alt="Gold Claddagh rings worn on one hand in the Goldcraft shop" loading="lazy"></div>
+  <div>
+   <span class="lab rv">The Claddagh</span>
+   <h2 class="rv">Love, loyalty <em>&amp; friendship.</em></h2>
+   <p class="lead rv">Hands for friendship, a heart for love, a crown for loyalty. And how you wear it says something too. Tap to see.</p>
+   <div class="ways" id="ways"></div>
+  </div>
+ </div>
+</section>
+
+<div class="strip" aria-hidden="true"><div class="tr" id="strip"></div></div>
+
+<section id="visit">
+ <div class="wrap visit">
+  <div>
+   <span class="lab rv">Visit Goldcraft</span>
+   <h2 class="rv">Come and see it <em>in the light.</em></h2>
+   <p class="lead rv">Jewellery is best chosen in person. Pop into our shop in the Jewellery Quarter, or message us to book a quiet appointment.</p>
+   <div class="info rv" style="margin-top:2rem">
+    <div class="row"><b>Where</b><span>Jewellery Quarter, Birmingham</span></div>
+    <div class="row"><b>Message</b><a href="https://ig.me/m/goldcraft_birmingham" target="_blank" rel="noopener">@goldcraft_birmingham</a></div>
+    <div class="row"><b>Facebook</b><a href="https://www.facebook.com/goldcraftjq/" target="_blank" rel="noopener">facebook.com/goldcraftjq</a></div>
+   </div>
+  </div>
+  <div class="map rv"><iframe loading="lazy" title="Jewellery Quarter Birmingham" src="https://www.google.com/maps?q=Goldcraft+Jewellers+Jewellery+Quarter+Birmingham&output=embed"></iframe></div>
+ </div>
+</section>
+
+<section class="appt" id="appointment">
+ <div class="wrap">
+  <span class="lab rv">Private appointments</span>
+  <h2 class="rv">Let's find <em>the one.</em></h2>
+  <div class="form rv">
+   <label>I'm looking for</label>
+   <div class="chips" id="look"><button class="on">Engagement ring</button><button>Wedding band</button><button>Eternity ring</button><button>A gift</button><button>Repair / resize</button></div>
+   <label>Budget (rough)</label>
+   <div class="chips" id="bud"><button>Under £500</button><button class="on">£500–£1,500</button><button>£1,500–£5,000</button><button>£5,000+</button><button>Not sure</button></div>
+   <label>Metal</label>
+   <div class="chips" id="met"><button>9ct gold</button><button class="on">18ct gold</button><button>Platinum</button><button>Not sure</button></div>
+   <div class="two"><div><label for="nm">Name</label><input id="nm" placeholder="Your name"></div><div><label for="wh">When suits?</label><input id="wh" placeholder="e.g. Saturday morning"></div></div>
+   <div class="out" id="out"></div>
+   <div class="ctas" style="justify-content:flex-start;margin-top:1.2rem"><a class="btn fill" id="send" href="https://ig.me/m/goldcraft_birmingham" target="_blank" rel="noopener">Send on Instagram</a><button class="btn" id="copy">Copy message</button></div>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <a class="logo" href="#top"><b>GOLDCRAFT</b><i></i><small>JEWELLERY QUARTER <span>EST 1975</span></small></a>
+ <p>Independent Family Jewellers · Birmingham</p>
+ <p style="opacity:.6;margin-top:.8rem">Demo concept by Codzo · photos from @goldcraft_birmingham</p>
+</footer>
+
+<div class="mbar"><a href="#collections">Collection</a><a href="https://ig.me/m/goldcraft_birmingham">Message us</a></div>
+<div class="lb" id="lb"><img id="lbi" alt=""></div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+/* sparkles */
+$('#sparks').innerHTML=Array.from({length:26},()=>`<i style="left:${Math.random()*100}%;top:${Math.random()*100}%;--s:${2+Math.random()*5}px;--d:${2+Math.random()*4}s;--l:${-Math.random()*5}s"></i>`).join('');
+
+/* collections */
+const C=[['marquise','eng dia','Engagement','Marquise solitaire','2ct D/VS1, platinum'],['sapphire','eng gem gold','Engagement','Sapphire trilogy & band','18ct yellow gold'],['eternity-box','dia','Diamonds','Baguette eternity band','Diamond-set, white metal'],['cognac','eng dia gold','Coloured diamonds','Pear cognac diamond','Natural diamonds, 18ct gold'],['tennis','dia','Diamonds','Oval tennis bracelet','A line of light'],['opals','gem gold','Gemstones','Opal rings','Opal magic in gold'],['crosses','gold dia','Gold','Diamond-set crosses','Gold pendants'],['earrings','gold','Gold','Knot hoop earrings','9ct gold']];
+function grid(f){$('#grid').innerHTML=C.filter(c=>f==='all'||c[1].split(' ').includes(f)).map((c,i)=>`<div class="card" style="animation-delay:${i*.06}s" data-src="images/${c[0]}.jpg"><div class="im"><img src="images/${c[0]}.jpg" alt="${c[3]}" loading="lazy"></div><div class="t"><small>${c[2]}</small><h3>${c[3]}</h3><p>${c[4]}</p></div></div>`).join('');
+ $$('.card').forEach(k=>k.onclick=()=>{$('#lbi').src=k.dataset.src;$('#lb').classList.add('on')})}
+$$('#tabs button').forEach(b=>b.onclick=()=>{$$('#tabs button').forEach(x=>x.classList.remove('on'));b.classList.add('on');grid(b.dataset.f)});grid('all');
+
+/* birthstones */
+const B=[['Jan','Garnet','#8e1d24','Deep red, for constancy and friendship.'],['Feb','Amethyst','#7a3ea8','Royal purple, for calm and clarity.'],['Mar','Aquamarine','#7fc6d6','Sea blue, for courage and serenity.'],['Apr','Diamond','#e9eef2','The April stone, for everlasting love.'],['May','Emerald','#1f8a54','Rich green, for rebirth and love.'],['Jun','Pearl','#efe6da','Soft lustre, for purity and grace.'],['Jul','Ruby','#c3123b','Fiery red, for passion and protection.'],['Aug','Peridot','#9bc23c','Bright green, for strength and joy.'],['Sep','Sapphire','#1f3c8f','Deep blue, for wisdom and loyalty.'],['Oct','Opal','#cfe6ea','Shimmering colour, for hope and creativity.'],['Nov','Citrine','#e0a91c','Golden yellow, for warmth and positivity.'],['Dec','Blue topaz','#4aa3d8','Cool blue, for calm and good fortune.']];
+$('#months').innerHTML=B.map((b,i)=>`<button data-i="${i}">${b[0].toUpperCase()}</button>`).join('');
+function bs(i){const b=B[i];$$('#months button').forEach((x,j)=>x.classList.toggle('on',j===i));$('#gem').setAttribute('fill',b[2]);$('#glow').style.background=b[2];
+ $('#bsn').innerHTML=`${b[1]} <em>· ${new Date(2026,i,1).toLocaleString('en-GB',{month:'long'})}</em>`;$('#bsm').textContent=b[3];$('#bsbtn').href='https://ig.me/m/goldcraft_birmingham'}
+$$('#months button').forEach(x=>x.onclick=()=>bs(+x.dataset.i));bs(new Date().getMonth());
+
+/* claddagh */
+const W=[['Right hand, heart facing out','Single, and open to love.',0,1],['Right hand, heart facing in','In a relationship, your heart is taken.',180,1],['Left hand, heart facing out','Engaged.',0,0],['Left hand, heart facing in','Married.',180,0]];
+const ic=(r,hand)=>`<svg viewBox="0 0 54 54"><circle cx="27" cy="27" r="25" fill="none" stroke="#e5dac6"/><text x="27" y="12" font-size="7" text-anchor="middle" fill="#b8924a" font-family="Montserrat">${hand?'R':'L'}</text><g transform="rotate(${r} 27 30)"><path d="M27 40 C14 32 16 20 23 22 C25 22.5 26.5 24 27 25.5 C27.5 24 29 22.5 31 22 C38 20 40 32 27 40Z" fill="#b8924a"/><path d="M21 19 l2-4 2 3 2-4 2 4 2-3 2 4z" fill="#d8b76f"/></g></svg>`;
+$('#ways').innerHTML=W.map((w,i)=>`<div class="way rv" data-i="${i}">${ic(w[2],w[3])}<div><b>${w[0]}</b><span>${w[1]}</span></div></div>`).join('');
+$$('.way').forEach(w=>w.onclick=()=>{$$('.way').forEach(x=>x.classList.remove('on'));w.classList.add('on')});
+
+/* strip */
+const S=['opals','tennis','birthstones','cognac','crosses','sapphire','earrings','claddagh'];
+$('#strip').innerHTML=[...S,...S].map(s=>`<img src="images/${s}.jpg" alt="" loading="lazy">`).join('');
+
+/* appointment */
+let st={look:'Engagement ring',bud:'£500–£1,500',met:'18ct gold'};
+function msg(){const m=`Hi Goldcraft ✨\nI'd love to book a visit.\n• Looking for: ${st.look}\n• Budget: ${st.bud}\n• Metal: ${st.met}\n• When: ${$('#wh').value||'-'}\nName: ${$('#nm').value||'-'}`;$('#out').textContent=m;return m}
+['look','bud','met'].forEach(id=>$$('#'+id+' button').forEach(b=>b.onclick=()=>{$$('#'+id+' button').forEach(x=>x.classList.remove('on'));b.classList.add('on');st[id]=b.textContent;msg()}));
+['#nm','#wh'].forEach(s=>$(s).oninput=msg);msg();
+$('#copy').onclick=async()=>{try{await navigator.clipboard.writeText(msg());$('#copy').textContent='Copied ✓'}catch(e){}setTimeout(()=>$('#copy').textContent='Copy message',2000)};
+$('#send').onclick=()=>{try{navigator.clipboard.writeText(msg())}catch(e){}};
+
+$('#lb').onclick=()=>$('#lb').classList.remove('on');
+addEventListener('scroll',()=>$('#nav').classList.toggle('solid',scrollY>60),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+$$('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
