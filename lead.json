@@ -1316,5 +1316,38 @@
     "demo_path": "sites/embroidered-apparel-uk/",
     "demo_url": "https://business-red-ten.vercel.app/embroidered-apparel-uk/",
     "status": "draft"
+  },
+  {
+    "slug": "ajw-plastering",
+    "business": "Adam John Wiggins Plastering (AJW)",
+    "trade": "Plastering, skimming, lime, Venetian",
+    "town": "Aylesbury",
+    "region": "Bucks, Herts, Beds, Oxon",
+    "country": "UK",
+    "address": null,
+    "phone": "07555 739 791 (WhatsApp)",
+    "email": null,
+    "instagram": "https://www.instagram.com/adamjohnwigginsplastering",
+    "rating": "4.9 (Google, per their post)",
+    "review_count": null,
+    "hours": "Calls Mon–Sat",
+    "maps_link": null,
+    "plus_code": null,
+    "website_status": "has_website",
+    "website_status_note": "adamjohnwigginsplastering.co.uk is a thin single page: no phone/email shown, no service area, no project photos, no reviews, no quote process. Their Instagram posts (navy/gold, Est. 2007, 200+ homes, 4.9★, reviews) are far more premium than the site.",
+    "services": [
+      "Plastering",
+      "Skimming",
+      "Lime plaster",
+      "Venetian plaster",
+      "Boarding to final finish",
+      "Repairs to full refurbs",
+      "Residential & commercial"
+    ],
+    "reviews": "Mr & Mrs Patel (Tring), Olivia D. (Wendover), James Holloway (Beaconsfield)",
+    "notes": "Family-run, took over from father, est. 2007. Sole trader likely: DM first. Pitch: site doesn't match the brand on IG.",
+    "demo_path": "sites/ajw-plastering/",
+    "demo_url": "https://business-red-ten.vercel.app/ajw-plastering/",
+    "status": "draft"
   }
 ]
